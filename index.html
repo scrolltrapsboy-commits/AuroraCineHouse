@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#e3e2e8","error-container":"#93000a","surface-tint":"#c6c6c8","surface-bright":"#38393e","on-surface":"#e3e2e8","secondary-fixed-dim":"#d1c5ad","on-tertiary-container":"#60646e","surface-container-high":"#292a2e","on-secondary":"#37301f","surface-container-lowest":"#0d0e12","on-secondary-fixed":"#211b0b","inverse-surface":"#e3e2e8","tertiary-container":"#dfe2ee","tertiary-fixed":"#dfe2ee","on-primary-fixed-variant":"#454749","primary-fixed":"#e2e2e4","primary":"#ffffff","on-tertiary":"#2c3039","on-primary":"#2f3132","surface-container-highest":"#343439","surface":"#121317","surface-variant":"#343439","error":"#ffb4ab","tertiary-fixed-dim":"#c3c6d2","on-primary-container":"#636466","on-surface-variant":"#c5c7c9","on-primary-fixed":"#1a1c1d","inverse-on-surface":"#2f3035","outline-variant":"#44474a","secondary-fixed":"#eee1c8","background":"#121317","on-tertiary-fixed-variant":"#424750","on-secondary-fixed-variant":"#4e4633","secondary-container":"#4e4633","surface-container":"#1e1f24","on-tertiary-fixed":"#171c24","primary-fixed-dim":"#c6c6c8","surface-container-low":"#1a1b20","inverse-primary":"#5d5e60","outline":"#8f9194","primary-container":"#e2e2e4","on-error-container":"#ffdad6","secondary":"#d1c5ad","on-secondary-container":"#c0b49c","on-error":"#690005","surface-dim":"#121317","tertiary":"#ffffff"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-md":"1rem","space-xs":"0.25rem","gutter":"1.5rem","space-sm":"0.5rem","space-xl":"2.5rem","margin":"2.5rem"},"fontFamily":{"headline-lg":["Plus Jakarta Sans"],"display-hero":["Plus Jakarta Sans"],"label-mono-detail":["Inter"],"headline-md":["Plus Jakarta Sans"],"body-lg":["Inter"],"headline-sm":["Plus Jakarta Sans"],"display-hero-mobile":["Plus Jakarta Sans"],"body-sm":["Inter"],"label-caps":["Plus Jakarta Sans"],"title-editorial":["Plus Jakarta Sans"],"body-md":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"]},"fontSize":{"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.025em","fontWeight":"400"}],"display-hero":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"300"}],"label-mono-detail":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"500"}],"body-lg":["17px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-hero-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.025em","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"label-caps":["11px",{"lineHeight":"14px","letterSpacing":"0.12em","fontWeight":"600"}],"title-editorial":["16px",{"lineHeight":"24px","letterSpacing":"0.08em","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"22px","letterSpacing":"-0.005em","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"500"}]}}}}</script><style id="aurora-fx">body{zoom:.8}@media(max-width:640px){body{zoom:.88}}
+#v3{position:fixed;inset:0;z-index:2147483000;background:#000;display:none;color:#F5F5F7;font-family:Inter,system-ui,sans-serif}#v3.on{display:block;animation:afade .3s ease both}@keyframes afade{from{opacity:0}to{opacity:1}}#v3.iris{animation:airis 1.1s cubic-bezier(.65,0,.25,1) both}@keyframes airis{from{clip-path:circle(0 at var(--cx) var(--cy))}to{clip-path:circle(320% at var(--cx) var(--cy))}}
+#cv3,#cv3 canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+body{transition:transform .7s cubic-bezier(.6,0,.2,1),filter .7s,opacity .7s}body.a-zo{transform:scale(1.3);filter:blur(10px);opacity:0}
+.a3g{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));backdrop-filter:blur(26px) saturate(160%);-webkit-backdrop-filter:blur(26px) saturate(160%);border:1px solid rgba(255,255,255,.14);border-top-color:rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 44px rgba(0,0,0,.45)}
+#intro{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:4;padding:26px 44px;text-align:center;border-radius:28px;transition:opacity .6s;pointer-events:none}#v3.go #intro{opacity:0}#intro h2{margin:6px 0;letter-spacing:.16em;font-weight:500;font-size:22px}#intro small{letter-spacing:.34em;color:#C9BDA5;font-size:11px}#intro .sub,.sub{color:#9296A1;font-size:13px}
+#aur-dates{zoom:.7;width:max-content;max-width:100%}
+.ahud{position:absolute;z-index:5;padding:7px 16px;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.025));backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);border:1px solid rgba(255,255,255,.1);border-top-color:rgba(255,255,255,.26);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 12px 36px rgba(0,0,0,.55)}
+.ahud:after{content:"";position:absolute;left:22px;right:22px;bottom:-1px;height:1px;background:linear-gradient(90deg,#ff3d6e,#ffb347,#ffe96b,#4dff9a,#33c9ff,#8a6bff,#ff3d6e,#ffb347);background-size:200% 100%;animation:argb 7s linear infinite;filter:drop-shadow(0 0 5px rgba(160,200,255,.7))}@keyframes argb{to{background-position:-200% 0}}
+.ahud.t{top:calc(env(safe-area-inset-top,0px) + 14px);left:50%;translate:-50% 0;width:min(920px,calc(100% - 24px));display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:30px;padding:6px 8px 6px 20px;font:500 11px Inter,sans-serif}
+.ahud.t #h3t{display:flex;align-items:center;gap:14px;flex-wrap:wrap;min-width:0}.ah-b{font:700 11px "Plus Jakarta Sans",sans-serif;letter-spacing:.3em;color:#C9BDA5}.ah-t{font:600 12px "Plus Jakarta Sans",sans-serif;letter-spacing:.14em;color:#F5F5F7}.ah-c{letter-spacing:.2em;color:#9296A1;font-size:10px}.ah-s{letter-spacing:.2em;font-size:10px;color:#211b0b;background:linear-gradient(180deg,#e0d5bd,#C9BDA5);padding:3px 10px;border-radius:12px;font-weight:700}.ah-h{color:#6b6f7a;font-size:10px;letter-spacing:.08em}
+.ahud.b{bottom:calc(env(safe-area-inset-bottom,0px) + 18px);left:50%;translate:-50% 0;display:flex;gap:5px;flex-wrap:wrap;width:max-content;justify-content:center;align-items:center;max-width:calc(100% - 20px);border-radius:30px;padding:7px 10px}.ah-d{width:1px;height:18px;background:rgba(255,255,255,.18);margin:0 6px}
+.apill{border:1px solid rgba(255,255,255,.12);border-top-color:rgba(255,255,255,.26);background:rgba(255,255,255,.06);color:#e9e7e1;border-radius:22px;padding:6px 12px;cursor:pointer;font:600 10px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:.14em;transition:.2s}.apill:hover{background:rgba(255,255,255,.15)}.apill.sc{letter-spacing:.08em;min-width:44px}.apill.on{background:linear-gradient(180deg,#e0d5bd,#C9BDA5);color:#211b0b;border-color:transparent;box-shadow:0 0 18px #c9bda566}
+#a-toast{position:fixed;left:50%;bottom:28px;translate:-50% 20px;z-index:2147482000;padding:11px 20px;border-radius:30px;font:500 13px Inter,sans-serif;color:#F5F5F7;opacity:0;pointer-events:none;transition:.3s}#a-toast.on{opacity:1;translate:-50% 0}
+
+[data-h]{transition:opacity .45s ease}
+#aurp{position:fixed;inset:0;z-index:2147483200;background:#000;display:none}#aurp.on{display:block}#aurp-cv,#aurp-v{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.aurp-top{position:absolute;top:18px;left:24px;right:24px;display:flex;gap:18px;align-items:center;color:#F5F5F7;font:600 12px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:.14em;text-shadow:0 2px 12px #000}.aurp-b{color:#C9BDA5;letter-spacing:.32em;font-weight:700}
+.aurp-bar{position:absolute;left:50%;bottom:22px;translate:-50% 0;width:min(900px,calc(100% - 28px));display:flex;gap:10px;align-items:center;padding:9px 14px;border-radius:30px;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);border:1px solid rgba(255,255,255,.12);border-top-color:rgba(255,255,255,.28);box-shadow:0 14px 40px rgba(0,0,0,.6);color:#e9e7e1;font:500 11px Inter,sans-serif}
+#aurp-prog{flex:1;height:4px;border-radius:3px;background:rgba(255,255,255,.18);cursor:pointer;position:relative}#aurp-prog i{display:block;height:100%;width:0;border-radius:3px;background:linear-gradient(90deg,#8d7c55,#e0d5bd)}#aurp-skip:disabled{opacity:.55}
+body.aur-seat main.pt-20{padding-top:7.4rem!important}
+
+.aur-mbtn{position:absolute;right:max(16px,calc(50% - 640px));top:118px;z-index:15;border:1px solid rgba(255,255,255,.16);border-top-color:rgba(255,255,255,.32);background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04));backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:#F5F5F7;border-radius:30px;padding:8px 16px;font:600 10.5px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:.16em;cursor:pointer}.aur-mbtn:hover{background:rgba(255,255,255,.2)}
+.aur-offer{position:absolute;right:max(16px,calc(50% - 640px));top:170px;z-index:15;width:min(300px,calc(100% - 32px));padding:14px 18px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,.04));backdrop-filter:blur(26px) saturate(170%);-webkit-backdrop-filter:blur(26px) saturate(170%);border:1px solid rgba(255,255,255,.14);border-top-color:rgba(255,255,255,.34);box-shadow:0 18px 50px rgba(0,0,0,.5);opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s;pointer-events:none}.aur-offer.on{opacity:1;transform:none}
+.aur-offer small{display:block;font:700 10px "Plus Jakarta Sans",sans-serif;letter-spacing:.22em;color:#C9BDA5}.aur-offer b{display:block;font:500 16px "Plus Jakarta Sans",sans-serif;margin:5px 0 2px;color:#F5F5F7}.aur-offer span{font-size:12px;color:#9296A1}
+.modal-aur{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;padding:16px;z-index:2147483100;backdrop-filter:blur(8px)}
+.aur-panel{width:min(520px,100%);max-height:92vh;overflow:auto;padding:24px;border-radius:26px;background:rgba(18,19,24,.92);border:1px solid rgba(255,255,255,.12);border-top-color:rgba(255,255,255,.28);box-shadow:0 30px 80px #000;color:#F5F5F7;font-family:Inter,sans-serif}
+.aur-panel h3{margin:0 0 6px;font:600 20px "Plus Jakarta Sans",sans-serif;letter-spacing:.04em}.aur-panel p{margin:0 0 14px;font-size:12.5px;color:#9296A1}.aur-panel label{display:block;margin:12px 0 4px;font:700 11px "Plus Jakarta Sans",sans-serif;letter-spacing:.16em;color:#C9BDA5}
+.aur-panel input{width:100%;padding:11px 13px;margin:0 0 6px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#F5F5F7;font:13px Inter,sans-serif}.aur-row{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}.aur-note{color:#ff8a8a;font-size:12px;min-height:16px;margin-top:8px}
+@media(max-width:700px){.aur-offer{top:auto;bottom:16px}.aur-mbtn{top:96px}}
+</style></head><body class="bg-surface-container-lowest text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col selection:bg-secondary-container selection:text-secondary-fixed"><header class="fixed top-0 left-0 right-0 z-50 px-gutter pt-space-md"><div class="max-w-7xl mx-auto h-20 px-space-lg rounded-full bg-surface-container/60 backdrop-blur-2xl shadow-[0_20px_48px_-12px_rgba(0,0,0,0.8),0_0_24px_0_rgba(201,189,165,0.08)] flex items-center justify-between"><div class="flex items-center gap-space-md shrink-0"><img alt="Aurora Cine House Emblem" class="h-8 w-auto object-contain" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e8dfc9%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238a7d5f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2227%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2219%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%221%22%20opacity%3D%22.6%22/%3E%3Cpath%20d%3D%22M20%2044%20L32%2017%20L44%2044%20M25%2036%20H39%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E"/><a class="flex flex-col" data-path="home" href="#"><span class="font-title-editorial text-title-editorial text-primary tracking-[0.2em] uppercase font-semibold">Aurora</span><span class="font-label-caps text-label-caps text-secondary tracking-[0.25em] uppercase -mt-space-xs">Cine House</span></a></div><nav class="hidden lg:flex items-center p-space-xs bg-surface-container-low/70 rounded-full" data-active-classes="bg-secondary-container text-secondary font-semibold shadow-inner"><a class="px-space-md py-space-xs rounded-full font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="movies" href="#">Movies</a><a class="px-space-md py-space-xs rounded-full font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="about" href="#">About</a><a class="px-space-md py-space-xs rounded-full font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="offers" href="#">Offers</a></nav><div class="flex items-center gap-space-md"><a class="relative p-[2px] rounded-full hover:scale-105 transition-transform" data-path="vip-profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23d1c5ad%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233a3328%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2225%22%20r%3D%2211%22%20fill%3D%22%2314151a%22%20opacity%3D%22.75%22/%3E%3Cpath%20d%3D%22M10%2064c2-17%2012-24%2022-24s20%207%2022%2024z%22%20fill%3D%22%2314151a%22%20opacity%3D%22.75%22/%3E%3C/svg%3E"/></a></div></div></header><main class="w-full pt-20 bg-surface-container-lowest flex-1"><div class="flex flex-col w-full">
+<!-- 1. HERO SECTION (Widescreen 70mm Cinematic Canvas) -->
+<section class="relative w-full -mt-20 overflow-hidden bg-surface-container-lowest">
+<!-- Full-Bleed Atmospheric Scrim & Image Canvas -->
+<div class="relative w-full min-h-[92vh] flex items-end pt-36 pb-space-xl px-gutter sm:px-margin">
+<!-- High-resolution panoramic backdrop with optical vignette -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center sm:bg-[center_top_20%] scale-[1.01] transition-transform duration-1000 ease-out" data-alt="Ultra-widescreen cinematic photograph of a luxury stealth yacht cutting softly through foggy nocturnal harbor canals lined with vintage streetlamps and industrial silhouette docks. Moody noir chiaroscuro lighting, deep obsidian waters with golden ripples, soft mist diffusing warm lantern glow in 70mm film grain." style="background-image: url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%209%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230b0c10%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231d1a14%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2216%22%20height%3D%229%22%20fill%3D%22url%28%23g%29%22/%3E%3C/svg%3E');">
+</div>
+<!-- VisionOS Multi-planar Depth Overlays & Vignettes -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-surface-container-lowest/30"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/40 to-transparent"></div>
+<div class="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-surface-container-lowest via-surface-container-lowest/80 to-transparent"></div>
+<!-- Hero Cinematic Content Container -->
+<div class="relative z-10 max-w-7xl mx-auto w-full flex flex-col gap-space-md">
+<!-- Live Status Pill -->
+<div class="flex items-center gap-space-sm w-fit">
+<div class="inline-flex items-center gap-2 px-space-md py-1.5 rounded-full bg-surface-container/60 backdrop-blur-2xl shadow-[0_4px_24px_rgba(0,0,0,0.6)]">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span data-h="pill" class="font-label-caps text-label-caps text-secondary tracking-[0.2em] uppercase font-semibold">
+              NOW SHOWING • THEATER AUDITORIUM 1
+            </span>
+</div>
+<div class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container/40 backdrop-blur-xl">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span data-h="rate" class="font-label-mono-detail text-label-mono-detail text-primary font-semibold">9.4 CRITICAL ACCLAIM</span>
+</div>
+</div>
+<!-- Movie Title with Editorial Typography -->
+<div class="space-y-space-xs max-w-4xl">
+<h1 data-h="title" class="font-display-hero text-display-hero-mobile md:text-display-hero text-primary tracking-tight font-light uppercase">
+            Crimson Harbor
+          </h1>
+<p data-h="tl" class="font-title-editorial text-title-editorial text-secondary tracking-[0.16em] uppercase">
+            A dangerous coast. A deeper secret.
+          </p>
+</div>
+<!-- Metadata Strip -->
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-2 text-on-surface-variant font-label-mono-detail text-label-mono-detail">
+<span data-h="cert" class="px-2 py-0.5 rounded-md bg-surface-container-highest text-primary font-semibold">CERT 15</span>
+<span data-h="dur" class="text-secondary font-semibold">2h 38m</span>
+<span>•</span>
+<span data-h="gen">Neo-Noir Mystery Thriller</span>
+<span>•</span>
+<span data-h="lang">English &amp; French Subtitles</span>
+<span>•</span>
+<span data-h="t1" class="text-primary font-medium">Christie 4K Laser</span>
+<span>•</span>
+<span data-h="t2" class="text-primary font-medium">Dolby Atmos 128-Ch</span>
+</div>
+<!-- Synopsis Narrative -->
+<p data-h="syn" class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl font-light leading-relaxed">
+          When an enigmatic heiress slips into the mist-shrouded waters of Saint-Guénole, Scotland Yard's most reclusive detective unearths an elite continental syndicate shrouded beneath high-society silence.
+        </p>
+<!-- Interactive CTA Bar & Quick Format Specs -->
+<div class="pt-space-sm flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="flex flex-wrap items-center gap-space-md">
+<!-- Primary Book CTA -->
+<a class="group relative inline-flex items-center gap-space-sm px-space-lg py-3.5 rounded-full bg-secondary text-on-secondary font-title-editorial text-title-editorial tracking-[0.12em] font-semibold transition-all duration-300 shadow-[0_12px_32px_-8px_rgba(209,197,173,0.5)] hover:scale-105 hover:bg-secondary-fixed" href="#screenings">
+<span class="material-symbols-outlined text-lg">confirmation_number</span>
+<span>BOOK TICKETS</span>
+<span class="material-symbols-outlined text-base transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+<!-- Secondary Trailer CTA -->
+<button class="inline-flex items-center gap-space-sm px-space-lg py-3.5 rounded-full bg-surface-container/70 backdrop-blur-2xl text-primary font-title-editorial text-title-editorial tracking-[0.1em] hover:bg-surface-container-high transition-all shadow-[0_8px_24px_rgba(0,0,0,0.5)]" onclick="document.getElementById('trailer-modal').classList.remove('hidden')" type="button">
+<span class="material-symbols-outlined text-secondary text-xl">play_circle</span>
+<span>WATCH TRAILER</span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant ml-1">2:45</span>
+</button>
+</div>
+<!-- Quick Specs Visual Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low/80 backdrop-blur-md">
+<span class="material-symbols-outlined text-secondary text-sm">filter_vintage</span>
+<span class="font-label-caps text-label-caps text-on-surface tracking-wider">CHRISTIE 4K DCI</span>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low/80 backdrop-blur-md">
+<span class="material-symbols-outlined text-secondary text-sm">surround_sound</span>
+<span class="font-label-caps text-label-caps text-on-surface tracking-wider">DOLBY ATMOS</span>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low/80 backdrop-blur-md">
+<span class="material-symbols-outlined text-secondary text-sm">airline_seat_recline_extra</span>
+<span class="font-label-caps text-label-caps text-on-surface tracking-wider">POLTRONA FRAU</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. DATE SELECTOR (Refined Liquid Glass Floating Strip) -->
+<section class="relative z-20 w-full px-gutter sm:px-margin -mt-6">
+<div id="aur-dates" class="max-w-7xl mx-auto">
+<div class="p-space-xs sm:p-2 rounded-2xl sm:rounded-full bg-surface-container-low/90 backdrop-blur-2xl shadow-[0_24px_48px_-12px_rgba(0,0,0,0.8)]">
+<div class="flex items-center justify-between gap-space-xs overflow-x-auto no-scrollbar py-1 px-1">
+<!-- Sat 28 Nov (Active) -->
+<button class="date-pill group flex-shrink-0 flex flex-col items-center justify-center w-20 sm:w-28 py-2.5 rounded-xl sm:rounded-full bg-secondary text-on-secondary shadow-[0_0_20px_rgba(209,197,173,0.3)] transition-all" type="button">
+<span class="font-label-caps text-[10px] tracking-[0.2em] font-bold text-on-secondary/80">TODAY</span>
+<span class="font-headline-sm text-headline-sm font-semibold leading-tight text-on-secondary">Sat 28</span>
+<span class="font-label-mono-detail text-[11px] text-on-secondary/70">Nov</span>
+</button>
+<!-- Sun 29 Nov -->
+<button class="date-pill group flex-shrink-0 flex flex-col items-center justify-center w-20 sm:w-28 py-2.5 rounded-xl sm:rounded-full bg-surface-container/40 hover:bg-surface-container text-on-surface-variant hover:text-primary transition-all" type="button">
+<span class="font-label-caps text-[10px] tracking-[0.2em] font-medium opacity-60">SUN</span>
+<span class="font-headline-sm text-headline-sm font-medium leading-tight text-on-surface">29</span>
+<span class="font-label-mono-detail text-[11px] opacity-70">Nov</span>
+</button>
+<!-- Mon 30 Nov -->
+<button class="date-pill group flex-shrink-0 flex flex-col items-center justify-center w-20 sm:w-28 py-2.5 rounded-xl sm:rounded-full bg-surface-container/40 hover:bg-surface-container text-on-surface-variant hover:text-primary transition-all" type="button">
+<span class="font-label-caps text-[10px] tracking-[0.2em] font-medium opacity-60">MON</span>
+<span class="font-headline-sm text-headline-sm font-medium leading-tight text-on-surface">30</span>
+<span class="font-label-mono-detail text-[11px] opacity-70">Nov</span>
+</button>
+<!-- Tue 1 Dec -->
+<button class="date-pill group flex-shrink-0 flex flex-col items-center justify-center w-20 sm:w-28 py-2.5 rounded-xl sm:rounded-full bg-surface-container/40 hover:bg-surface-container text-on-surface-variant hover:text-primary transition-all" type="button">
+<span class="font-label-caps text-[10px] tracking-[0.2em] font-medium opacity-60">TUE</span>
+<span class="font-headline-sm text-headline-sm font-medium leading-tight text-on-surface">01</span>
+<span class="font-label-mono-detail text-[11px] opacity-70">Dec</span>
+</button>
+<!-- Wed 2 Dec -->
+<button class="date-pill group flex-shrink-0 flex flex-col items-center justify-center w-20 sm:w-28 py-2.5 rounded-xl sm:rounded-full bg-surface-container/40 hover:bg-surface-container text-on-surface-variant hover:text-primary transition-all" type="button">
+<span class="font-label-caps text-[10px] tracking-[0.2em] font-medium opacity-60">WED</span>
+<span class="font-headline-sm text-headline-sm font-medium leading-tight text-on-surface">02</span>
+<span class="font-label-mono-detail text-[11px] opacity-70">Dec</span>
+</button>
+<!-- Thu 3 Dec -->
+<button class="date-pill group flex-shrink-0 flex flex-col items-center justify-center w-20 sm:w-28 py-2.5 rounded-xl sm:rounded-full bg-surface-container/40 hover:bg-surface-container text-on-surface-variant hover:text-primary transition-all" type="button">
+<span class="font-label-caps text-[10px] tracking-[0.2em] font-medium opacity-60">THU</span>
+<span class="font-headline-sm text-headline-sm font-medium leading-tight text-on-surface">03</span>
+<span class="font-label-mono-detail text-[11px] opacity-70">Dec</span>
+</button>
+<!-- Fri 4 Dec -->
+<button class="date-pill group flex-shrink-0 flex flex-col items-center justify-center w-20 sm:w-28 py-2.5 rounded-xl sm:rounded-full bg-surface-container/40 hover:bg-surface-container text-on-surface-variant hover:text-primary transition-all" type="button">
+<span class="font-label-caps text-[10px] tracking-[0.2em] font-medium opacity-60">FRI</span>
+<span class="font-headline-sm text-headline-sm font-medium leading-tight text-on-surface">04</span>
+<span class="font-label-mono-detail text-[11px] opacity-70">Dec</span>
+</button>
+<!-- VIP Calendar Selector -->
+<button class="hidden md:flex flex-shrink-0 items-center gap-2 px-space-md py-2.5 rounded-full bg-surface-container-high/70 hover:bg-surface-container-highest text-secondary transition-all" type="button">
+<span class="material-symbols-outlined text-lg">calendar_month</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Full Month</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. NOW SHOWING — LUXURY MOVIE COLLECTION -->
+<section class="w-full px-gutter sm:px-margin pt-space-xl" id="screenings">
+<div class="max-w-7xl mx-auto space-y-space-lg">
+<!-- Section Header with Category Tabs -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-xs">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-caps text-label-caps text-secondary tracking-[0.25em] uppercase font-semibold">
+              Curated Programme
+            </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary tracking-tight">
+            Now Showing
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Discover what's playing at Aurora. Handpicked masterworks presented in Christie 4K Laser &amp; spatial Dolby Atmos.
+          </p>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-2 overflow-x-auto pb-2">
+<button class="filter-btn px-4 py-1.5 rounded-full bg-secondary text-on-secondary font-body-sm text-body-sm font-medium shadow-md" type="button">
+            All Experiences
+          </button>
+<button class="filter-btn px-4 py-1.5 rounded-full bg-surface-container-high/60 hover:bg-surface-container-highest text-on-surface-variant hover:text-primary font-body-sm text-body-sm transition-all" type="button">
+            Dolby Atmos
+          </button>
+<button class="filter-btn px-4 py-1.5 rounded-full bg-surface-container-high/60 hover:bg-surface-container-highest text-on-surface-variant hover:text-primary font-body-sm text-body-sm transition-all" type="button">
+            70mm Film
+          </button>
+<button class="filter-btn px-4 py-1.5 rounded-full bg-surface-container-high/60 hover:bg-surface-container-highest text-on-surface-variant hover:text-primary font-body-sm text-body-sm transition-all" type="button">
+            Private Lounges
+          </button>
+</div>
+</div>
+<!-- Film Showcase Stack -->
+<div class="flex flex-col gap-space-lg">
+<!-- Film Card 1: Crimson Harbor -->
+<article class="group relative rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-md sm:p-space-lg transition-all duration-300 hover:bg-surface-container shadow-[0_20px_40px_rgba(0,0,0,0.6)]">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Movie Poster with Ratio 0.75 -->
+<div class="lg:col-span-3 sm:max-w-xs lg:max-w-none mx-auto w-full">
+<div class="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high group-hover:scale-[1.02] transition-transform duration-500">
+<img data-mv="crimson" class="w-full h-full object-cover" data-alt="Official premiere portrait movie poster for 'Crimson Harbor' directed by Elara Vance. A solitary silhouette in a vintage trench coat and fedora walks along a rain-slicked wooden pier overlooking foggy harbor waters with moored fishing boats and warm glowing streetlamps, moody neo-noir atmospheric lighting." src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237a1022%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff7a3c%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ECRIMSON%20HARBOR%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3E%3C/text%3E%3C/svg%3E"/>
+<!-- Floating Format Badges -->
+<div class="absolute top-3 left-3 flex flex-col gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-lowest/80 backdrop-blur-md font-label-caps text-[10px] text-secondary tracking-widest font-semibold">
+                    PREMIERE SELECTION
+                  </span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest/70 backdrop-blur-md font-label-caps text-[9px] text-primary tracking-widest">
+                    DOLBY ATMOS
+                  </span>
+</div>
+</div>
+</div>
+<!-- Movie Narrative & Specs -->
+<div class="lg:col-span-9 flex flex-col justify-between h-full space-y-space-md">
+<div class="space-y-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
+                      Crimson Harbor
+                    </h3>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">15</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline-sm text-headline-sm text-primary">9.4</span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">/ 10 IMDb</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-mono-detail text-label-mono-detail text-on-surface-variant">
+<span class="text-primary font-medium">Dir. Elara Vance</span>
+<span>•</span>
+<span>Starring Anna Lynch, Liam Reed</span>
+<span>•</span>
+<span>2h 38m</span>
+<span>•</span>
+<span class="text-secondary font-medium">Auditorium 1 (Christie 4K Dual Laser)</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2 sm:line-clamp-none">
+                  A high-society disappearance unspools a web of geopolitical extortion along the Breton coast. Max Richter’s melancholic orchestral score mixed natively for 128 discrete Dolby Atmos ceiling conduits.
+                </p>
+</div>
+<!-- Real-time Showtimes Array -->
+<div class="pt-space-xs space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">
+                    Select Showtime • Sat 28 Nov
+                  </span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">
+                    All seats include Sommelier Welcome Flute
+                  </span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<!-- Showtime 1 -->
+<button class="group/pill flex flex-col p-3 rounded-2xl bg-surface-container-low/80 hover:bg-surface-container-high transition-all text-left" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold group-hover/pill:text-secondary">02:00 PM</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Matinee</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">443 / 443 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">Christie Laser • Screen 1</span>
+</button>
+<!-- Showtime 2 (Selected / Evening Prime) -->
+<button class="group/pill relative flex flex-col p-3 rounded-2xl bg-secondary-container/50 text-secondary transition-all text-left shadow-[0_0_24px_rgba(209,197,173,0.15)]" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-secondary font-semibold">06:30 PM</span>
+<span class="font-label-caps text-[10px] px-2 py-0.5 rounded-full bg-secondary text-on-secondary font-bold">PRIME</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-secondary-fixed">443 / 443 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">Christie Laser • Screen 1</span>
+</button>
+<!-- Showtime 3 -->
+<button class="group/pill flex flex-col p-3 rounded-2xl bg-surface-container-low/80 hover:bg-surface-container-high transition-all text-left" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold group-hover/pill:text-secondary">10:30 PM</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Late Night</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">443 / 443 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">Christie Laser • Screen 1</span>
+</button>
+</div>
+</div>
+<!-- Card Action Bar -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-mono-detail text-label-mono-detail">
+<span class="material-symbols-outlined text-secondary text-base">wine_bar</span>
+<span>Laurent-Perrier Bar open 45m prior to screening</span>
+</div>
+<a class="inline-flex items-center gap-2 px-space-md py-2 rounded-full bg-surface-container-highest hover:bg-secondary hover:text-on-secondary text-primary font-title-editorial text-title-editorial transition-all" href="#interactive-seatmap">
+<span>Reserve Seats</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+<!-- Film Card 2: Echoes of Mars -->
+<article class="group relative rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-md sm:p-space-lg transition-all duration-300 hover:bg-surface-container shadow-[0_20px_40px_rgba(0,0,0,0.6)]">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Movie Poster with Ratio 0.75 -->
+<div class="lg:col-span-3 sm:max-w-xs lg:max-w-none mx-auto w-full">
+<div class="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high group-hover:scale-[1.02] transition-transform duration-500">
+<img data-mv="mars" alt="Echoes of Mars Poster" class="w-full h-full object-cover" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2310306b%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233ccbff%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3EECHOES%20OF%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3EMARS%3C/text%3E%3C/svg%3E"/>
+<div class="absolute top-3 left-3 flex flex-col gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-lowest/80 backdrop-blur-md font-label-caps text-[10px] text-secondary tracking-widest font-semibold">
+                    IMAX LASER 3D
+                  </span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest/70 backdrop-blur-md font-label-caps text-[9px] text-primary tracking-widest">
+                    DOLBY VISION
+                  </span>
+</div>
+</div>
+</div>
+<!-- Movie Narrative & Specs -->
+<div class="lg:col-span-9 flex flex-col justify-between h-full space-y-space-md">
+<div class="space-y-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
+                      Echoes of Mars
+                    </h3>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">12A</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline-sm text-headline-sm text-primary">9.1</span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">/ 10 IMDb</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-mono-detail text-label-mono-detail text-on-surface-variant">
+<span class="text-primary font-medium">Dir. Marcus Thorne</span>
+<span>•</span>
+<span>Starring Elena Rostova, Tariq Mansour</span>
+<span>•</span>
+<span>2h 45m</span>
+<span>•</span>
+<span class="text-secondary font-medium">Auditorium 2 (Curved Horizon 70mm Screen)</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2 sm:line-clamp-none">
+                  A stranded bio-acoustic surveyor encounters non-terrestrial resonance deep inside Martian basalt canyons. Recorded with custom 64-track analog hydrophones and projected at 48 frames per second.
+                </p>
+</div>
+<!-- Showtimes Array -->
+<div class="pt-space-xs space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">
+                    Select Showtime • Sat 28 Nov
+                  </span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">
+                    Exclusive IMAX Dual-Laser Presentation
+                  </span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<!-- Showtime 1 -->
+<button class="group/pill flex flex-col p-3 rounded-2xl bg-surface-container-low/80 hover:bg-surface-container-high transition-all text-left" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold group-hover/pill:text-secondary">01:15 PM</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Matinee</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">380 / 380 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">IMAX Laser 3D • Screen 2</span>
+</button>
+<!-- Showtime 2 -->
+<button class="group/pill flex flex-col p-3 rounded-2xl bg-surface-container-low/80 hover:bg-surface-container-high transition-all text-left" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold group-hover/pill:text-secondary">05:00 PM</span>
+<span class="font-label-caps text-[10px] text-amber-400 font-semibold uppercase">Selling Fast</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">380 / 380 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">IMAX Laser 3D • Screen 2</span>
+</button>
+<!-- Showtime 3 -->
+<button class="group/pill flex flex-col p-3 rounded-2xl bg-surface-container-low/80 hover:bg-surface-container-high transition-all text-left" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold group-hover/pill:text-secondary">09:15 PM</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Gala Evening</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">380 / 380 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">IMAX Laser 3D • Screen 2</span>
+</button>
+</div>
+</div>
+<!-- Card Action Bar -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-mono-detail text-label-mono-detail">
+<span class="material-symbols-outlined text-secondary text-base">headphones</span>
+<span>Headphone calibration available upon request</span>
+</div>
+<a class="inline-flex items-center gap-2 px-space-md py-2 rounded-full bg-surface-container-highest hover:bg-secondary hover:text-on-secondary text-primary font-title-editorial text-title-editorial transition-all" href="#interactive-seatmap">
+<span>Reserve Seats</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+<!-- Film Card 3: The Last Lantern -->
+<article class="group relative rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-md sm:p-space-lg transition-all duration-300 hover:bg-surface-container shadow-[0_20px_40px_rgba(0,0,0,0.6)]">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Movie Poster with Ratio 0.75 -->
+<div class="lg:col-span-3 sm:max-w-xs lg:max-w-none mx-auto w-full">
+<div class="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high group-hover:scale-[1.02] transition-transform duration-500">
+<img data-mv="lantern" alt="The Last Lantern Poster" class="w-full h-full object-cover" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230f4a38%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239dff6a%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ETHE%20LAST%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ELANTERN%3C/text%3E%3C/svg%3E"/>
+<div class="absolute top-3 left-3 flex flex-col gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-lowest/80 backdrop-blur-md font-label-caps text-[10px] text-secondary tracking-widest font-semibold">
+                    70MM ANALOG
+                  </span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest/70 backdrop-blur-md font-label-caps text-[9px] text-primary tracking-widest">
+                    DIRECTOR'S CUT
+                  </span>
+</div>
+</div>
+</div>
+<!-- Movie Narrative & Specs -->
+<div class="lg:col-span-9 flex flex-col justify-between h-full space-y-space-md">
+<div class="space-y-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
+                      The Last Lantern
+                    </h3>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">18</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline-sm text-headline-sm text-primary">8.9</span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">/ 10 IMDb</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-mono-detail text-label-mono-detail text-on-surface-variant">
+<span class="text-primary font-medium">Dir. Arthur Pendelton</span>
+<span>•</span>
+<span>Starring Charlotte Vane, Sir Anthony Cross</span>
+<span>•</span>
+<span>2h 14m</span>
+<span>•</span>
+<span class="text-secondary font-medium">Auditorium 3 (4DX Motion)</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2 sm:line-clamp-none">
+                  A gaslit procedural following the vanishing of an antiquarian in Victorian Prague. Projected directly from the filmmaker's preserved 5-perforation 70mm archival celluloid reel.
+                </p>
+</div>
+<!-- Showtimes Array -->
+<div class="pt-space-xs space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">
+                    Select Showtime • Sat 28 Nov
+                  </span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">
+                    Authentic 70mm Mechanical Projection
+                  </span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<!-- Showtime 1 -->
+<button class="group/pill flex flex-col p-3 rounded-2xl bg-surface-container-low/80 hover:bg-surface-container-high transition-all text-left" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold group-hover/pill:text-secondary">03:45 PM</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Afternoon</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">96 / 96 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">4DX Motion • Screen 3</span>
+</button>
+<!-- Showtime 2 -->
+<button class="group/pill flex flex-col p-3 rounded-2xl bg-surface-container-low/80 hover:bg-surface-container-high transition-all text-left" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold group-hover/pill:text-secondary">07:15 PM</span>
+<span class="font-label-caps text-[10px] text-amber-400 font-semibold uppercase">Only 42 Seats</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">96 / 96 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">4DX Motion • Screen 3</span>
+</button>
+<!-- Showtime 3 -->
+<button class="group/pill flex flex-col p-3 rounded-2xl bg-surface-container-low/80 hover:bg-surface-container-high transition-all text-left" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold group-hover/pill:text-secondary">10:45 PM</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Midnight Run</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">96 / 96 Available</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-wider mt-2">4DX Motion • Screen 3</span>
+</button>
+</div>
+</div>
+<!-- Card Action Bar -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-mono-detail text-label-mono-detail">
+<span class="material-symbols-outlined text-secondary text-base">local_bar</span>
+<span>Sommelier curation: 2018 Saint-Émilion Grand Cru</span>
+</div>
+<a class="inline-flex items-center gap-2 px-space-md py-2 rounded-full bg-surface-container-highest hover:bg-secondary hover:text-on-secondary text-primary font-title-editorial text-title-editorial transition-all" href="#interactive-seatmap">
+<span>Reserve Seats</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE THEATER SEATING PREVIEW (Architectural Arc & Refraction Engine) -->
+<section class="w-full px-gutter sm:px-margin pt-space-xl" id="interactive-seatmap">
+<div class="max-w-7xl mx-auto rounded-3xl bg-surface-container-low/70 backdrop-blur-2xl p-space-md sm:p-space-xl shadow-[0_24px_50px_rgba(0,0,0,0.8)]">
+<div class="flex flex-col md:flex-row items-start md:items-end justify-between gap-space-md pb-space-lg">
+<div class="space-y-1">
+<span class="font-label-caps text-label-caps text-secondary tracking-[0.2em] uppercase">Interactive Seating Experience</span>
+<h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">Auditorium 1 • Director's Salon</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Crimson Harbor • 06:30 PM • Row G VIP Center Selected</p>
+</div>
+<!-- Seating Legend -->
+<div class="flex flex-wrap items-center gap-4 text-xs font-label-mono-detail text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-surface-container-highest"></span>
+<span>Standard Patrons</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-secondary-container"></span>
+<span>VIP Lounger</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-secondary shadow-[0_0_8px_rgba(209,197,173,0.8)]"></span>
+<span class="text-primary font-medium">Selected</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-surface-container-lowest opacity-40"></span>
+<span>Reserved</span>
+</div>
+</div>
+</div>
+<!-- Screen Arc Visualization -->
+<div class="relative w-full max-w-4xl mx-auto flex flex-col items-center pt-space-md pb-space-lg">
+<!-- Curved Screen Beam -->
+<div class="w-3/4 h-2 rounded-full bg-secondary shadow-[0_0_28px_rgba(209,197,173,0.9),0_0_60px_rgba(209,197,173,0.4)]"></div>
+<div class="w-full h-16 bg-gradient-to-b from-secondary/15 via-secondary/5 to-transparent blur-md"></div>
+<span class="font-label-caps text-label-caps text-secondary tracking-[0.3em] uppercase -mt-10 mb-8">
+          CURVED MICRO-PERFORATED 4K LASER CANVAS
+        </span>
+<!-- Architectural Seats Grid -->
+<div class="w-full space-y-3 flex flex-col items-center">
+<!-- Row A -->
+<div class="flex items-center gap-2 sm:gap-3">
+<span class="font-label-mono-detail text-[11px] text-on-surface-variant w-4">A</span>
+<div class="flex gap-1.5 sm:gap-2">
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-lowest opacity-40"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-lowest opacity-40"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+</div>
+<span class="font-label-mono-detail text-[11px] text-on-surface-variant w-4 text-right">A</span>
+</div>
+<!-- Row B -->
+<div class="flex items-center gap-2 sm:gap-3">
+<span class="font-label-mono-detail text-[11px] text-on-surface-variant w-4">B</span>
+<div class="flex gap-1.5 sm:gap-2">
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-lowest opacity-40"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-lowest opacity-40"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+</div>
+<span class="font-label-mono-detail text-[11px] text-on-surface-variant w-4 text-right">B</span>
+</div>
+<!-- Row C (VIP Lounger Cluster) -->
+<div class="flex items-center gap-2 sm:gap-3">
+<span class="font-label-mono-detail text-[11px] text-secondary font-semibold w-4">C</span>
+<div class="flex gap-1.5 sm:gap-2">
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-secondary-container hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-secondary-container hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-secondary shadow-[0_0_10px_rgba(209,197,173,0.8)] cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-secondary shadow-[0_0_10px_rgba(209,197,173,0.8)] cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-secondary-container hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-secondary-container hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-lowest opacity-40"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-secondary-container hover:bg-secondary transition-colors cursor-pointer"></span>
+</div>
+<span class="font-label-mono-detail text-[11px] text-secondary font-semibold w-4 text-right">C</span>
+</div>
+<!-- Row D -->
+<div class="flex items-center gap-2 sm:gap-3">
+<span class="font-label-mono-detail text-[11px] text-on-surface-variant w-4">D</span>
+<div class="flex gap-1.5 sm:gap-2">
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-lowest opacity-40"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+<span class="w-4 h-4 sm:w-5 sm:h-5 rounded bg-surface-container-highest hover:bg-secondary transition-colors cursor-pointer"></span>
+</div>
+<span class="font-label-mono-detail text-[11px] text-on-surface-variant w-4 text-right">D</span>
+</div>
+</div>
+<!-- Reservation Slate Tray -->
+<div class="mt-space-lg w-full max-w-xl p-space-md rounded-2xl bg-surface-container/90 backdrop-blur-xl flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="space-y-0.5 text-center sm:text-left">
+<span class="font-label-caps text-[10px] text-secondary uppercase tracking-widest">Active Reservation</span>
+<p class="font-headline-sm text-headline-sm text-primary font-medium">Row C, Seats 03 &amp; 04</p>
+<p class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">Includes 2x Royal Poltrona Recliners &amp; Sommelier pairing</p>
+</div>
+<div class="flex items-center gap-space-md shrink-0">
+<div class="text-right">
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">Total</span>
+<p class="font-headline-sm text-headline-sm text-primary font-semibold">₹367.80</p>
+</div>
+<button class="px-space-md py-2.5 rounded-full bg-secondary text-on-secondary font-title-editorial text-title-editorial font-semibold hover:bg-secondary-fixed transition-all shadow-[0_4px_20px_rgba(209,197,173,0.4)]" type="button">
+              Confirm &amp; Pay
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. CINEMA INFORMATION & VIP AMENITIES (Apple-Style Bento Specs Grid) -->
+<section class="w-full px-gutter sm:px-margin pt-space-xl">
+<div class="max-w-7xl mx-auto space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-caps text-label-caps text-secondary tracking-[0.25em] uppercase font-semibold">
+          Spatial Purity &amp; Architecture
+        </span>
+<h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary tracking-tight">
+          The Venue — Mayfair Flagship
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          Designed without compromise. Every inch of Aurora Mayfair is acoustically engineered and optically pristine.
+        </p>
+</div>
+<!-- Bento Grid (4 Minimal Refraction Glass Panels) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Panel 1: Christie 4K Laser (Large 7 Cols) -->
+<div class="md:col-span-7 rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-lg flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-2xl bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">camera</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-light">
+              Christie 4K Pure RGB Laser
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg leading-relaxed">
+              Dual head illuminated optics generating 60,000 lumens with native Rec. 2020 ultra-wide color gamut. Experience absolute blacks and infinite contrast calibrated daily by master projectionists.
+            </p>
+</div>
+<!-- Micro Spec Diagram (Inline SVG under 2KB) -->
+<div class="pt-space-sm">
+<div class="p-space-md rounded-2xl bg-surface-container-lowest/80 flex items-center justify-between gap-4">
+<div class="space-y-1">
+<span class="font-label-mono-detail text-[11px] text-secondary uppercase tracking-widest">Contrast Fidelity</span>
+<p class="font-headline-sm text-headline-sm text-primary">6,000:1</p>
+</div>
+<div class="space-y-1">
+<span class="font-label-mono-detail text-[11px] text-secondary uppercase tracking-widest">Color Gamut</span>
+<p class="font-headline-sm text-headline-sm text-primary">98.5% Rec.2020</p>
+</div>
+<div class="space-y-1">
+<span class="font-label-mono-detail text-[11px] text-secondary uppercase tracking-widest">Luminance</span>
+<p class="font-headline-sm text-headline-sm text-primary">31 fL Peak 3D</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Panel 2: Dolby Atmos Spatial Sound (5 Cols) -->
+<div class="md:col-span-5 rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-lg flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-2xl bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">spatial_audio</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-light">
+              Dolby Atmos 128-Object Acoustic Field
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Every patron is enveloped by 64 ribbon transducers concealed behind sound-transparent acoustic velvet, creating three-dimensional spatial trajectory realism.
+            </p>
+</div>
+<!-- Soundwave Sparkline Data Visualisation (SVG) -->
+<div class="h-20 w-full flex items-center justify-center pt-2">
+<svg class="w-full h-12 text-secondary" fill="none" viewbox="0 0 300 40" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 20 Q 25 5, 50 20 T 100 20 T 150 2 T 200 38 T 250 10 T 300 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+<path d="M0 20 Q 25 15, 50 20 T 100 20 T 150 12 T 200 28 T 250 16 T 300 20" fill="none" opacity="0.4" stroke="currentColor" stroke-linecap="round" stroke-width="1.2"></path>
+</svg>
+</div>
+</div>
+<!-- Panel 3: Poltrona Frau Luxury Loungers (5 Cols) -->
+<div class="md:col-span-5 rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-lg flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-2xl bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">chair</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-light">
+              Poltrona Frau Recliners
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Handcrafted Italian leather armchairs engineered with whisper-quiet hydraulic articulation, individual temperature control, and discreet sommelier call service.
+            </p>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-highest font-label-mono-detail text-label-mono-detail text-primary">Heated Seat Coils</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest font-label-mono-detail text-label-mono-detail text-primary">Crystal Flute Caddy</span>
+</div>
+</div>
+<!-- Panel 4: Concierge & Berkeley Square Map Location (7 Cols) -->
+<div class="md:col-span-7 rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-lg flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="w-10 h-10 rounded-2xl bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">pin_drop</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<h3 class="font-headline-md text-headline-md text-primary font-light">
+                14 Berkeley Square, Mayfair
+              </h3>
+<span class="font-label-mono-detail text-label-mono-detail text-secondary">London W1J 5AR</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Discreet subterranean private entrance with complimentary valet parking service. The Grand Salon and Champagne Bar are available for private hiring and patron receptions.
+            </p>
+</div>
+<div class="w-full h-32 bg-cover bg-center rounded-2xl relative overflow-hidden flex items-end p-space-md shadow-inner" data-alt="Monochrome architectural street photograph of Berkeley Square Mayfair London at twilight with glowing vintage streetlights and luxury building facades." data-location="14 Berkeley Square, Mayfair, London" style="background-image: url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%209%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230b0c10%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231d1a14%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2216%22%20height%3D%229%22%20fill%3D%22url%28%23g%29%22/%3E%3C/svg%3E');">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between w-full">
+<div class="flex items-center gap-2 text-primary font-label-mono-detail text-label-mono-detail">
+<span class="material-symbols-outlined text-secondary text-sm">directions_car</span>
+<span>Valet Check-in Available 30m Prior</span>
+</div>
+<a class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-mono-detail text-label-mono-detail font-medium hover:bg-secondary-fixed transition-colors" href="tel:+442079460880">
+<span>Call Desk</span>
+<span class="material-symbols-outlined text-xs">call</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TRAILER MODAL DIALOG (visionOS Liquid Glass Modal) -->
+<div class="hidden fixed inset-0 z-[100] flex items-center justify-center p-gutter sm:p-margin bg-surface-container-lowest/80 backdrop-blur-3xl transition-opacity" id="trailer-modal">
+<div class="relative w-full max-w-4xl rounded-3xl bg-surface-container/90 backdrop-blur-2xl p-space-md sm:p-space-lg shadow-[0_32px_64px_rgba(0,0,0,0.9)]">
+<!-- Modal Close Button -->
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-high text-on-surface hover:text-primary transition-all" onclick="document.getElementById('trailer-modal').classList.add('hidden')" type="button">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+<div class="space-y-space-md">
+<div class="space-y-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Official Preview Trailer</span>
+<h4 class="font-headline-md text-headline-md text-primary">Crimson Harbor (2025)</h4>
+</div>
+<!-- Video Player Visualizer Aspect 16:9 -->
+<div class="relative aspect-video rounded-2xl overflow-hidden bg-surface-container-lowest flex items-center justify-center shadow-inner">
+<div class="absolute inset-0 bg-cover bg-center opacity-70" data-alt="Dramatic 16 by 9 frame from Crimson Harbor movie showing an illuminated nighttime pier over dark misty ocean waters with silhouette figures and moody cinematography." style="background-image: url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%209%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230b0c10%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231d1a14%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2216%22%20height%3D%229%22%20fill%3D%22url%28%23g%29%22/%3E%3C/svg%3E');">
+</div>
+<button class="relative z-10 w-20 h-20 rounded-full bg-secondary text-on-secondary flex items-center justify-center hover:scale-110 transition-transform shadow-[0_0_32px_rgba(209,197,173,0.8)]" type="button">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</button>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-label-mono-detail text-primary bg-surface-container-lowest/60 backdrop-blur-md px-4 py-2 rounded-xl">
+<span>Christie 4K DCI • Dolby Atmos 7.1 Stem</span>
+<span>00:00 / 02:45</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interactions for date selector and filters
+  document.querySelectorAll('.date-pill').forEach(pill => {
+    pill.addEventListener('click', function() {
+      document.querySelectorAll('.date-pill').forEach(p => {
+        p.classList.remove('bg-secondary', 'text-on-secondary', 'shadow-[0_0_20px_rgba(209,197,173,0.3)]');
+        p.classList.add('bg-surface-container/40', 'text-on-surface-variant');
+        const badge = p.querySelector('.font-label-caps');
+        if (badge && badge.textContent.trim() === 'TODAY') {
+          // retain text
+        }
+      });
+      this.classList.remove('bg-surface-container/40', 'text-on-surface-variant');
+      this.classList.add('bg-secondary', 'text-on-secondary', 'shadow-[0_0_20px_rgba(209,197,173,0.3)]');
+    });
+  });
+
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-secondary', 'text-on-secondary', 'shadow-md');
+        b.classList.add('bg-surface-container-high/60', 'text-on-surface-variant');
+      });
+      this.classList.remove('bg-surface-container-high/60', 'text-on-surface-variant');
+      this.classList.add('bg-secondary', 'text-on-secondary', 'shadow-md');
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-lowest mt-space-xl"><div class="max-w-7xl mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-lg mb-space-xl"><div class="space-y-space-sm"><div class="flex items-center gap-space-sm"><img alt="Aurora Cine House Emblem" class="h-6 w-auto object-contain" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e8dfc9%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238a7d5f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2227%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2219%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%221%22%20opacity%3D%22.6%22/%3E%3Cpath%20d%3D%22M20%2044%20L32%2017%20L44%2044%20M25%2036%20H39%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E"/><span class="font-title-editorial text-title-editorial text-primary tracking-widest uppercase">Aurora</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">The sanctuary of optical purity and acoustic perfection. Curated luxury projection for discerning film patrons.</p><div class="flex items-center gap-space-sm pt-space-xs"><span class="font-label-caps text-label-caps px-space-sm py-[2px] rounded-full bg-surface-container-high text-secondary">DOLBY ATMOS</span><span class="font-label-caps text-label-caps px-space-sm py-[2px] rounded-full bg-surface-container-high text-secondary">70MM IMAX</span></div></div><div><h4 class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em] mb-space-md">Screening Lounges</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary cursor-pointer transition-colors">Mayfair Director\'s Salon</li><li class="hover:text-primary cursor-pointer transition-colors">Knightsbridge Royal Suite</li><li class="hover:text-primary cursor-pointer transition-colors">Belgravia 70mm Auditorium</li><li class="hover:text-primary cursor-pointer transition-colors">Private Champagne Gallery</li></ul></div><div><h4 class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em] mb-space-md">Curated Programs</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary cursor-pointer transition-colors">Archival 35mm Masterworks</li><li class="hover:text-primary cursor-pointer transition-colors">Festival Laureates</li><li class="hover:text-primary cursor-pointer transition-colors">Auteur Retrospectives</li><li class="hover:text-primary cursor-pointer transition-colors">Private Salon Hire</li></ul></div><div><h4 class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em] mb-space-md">VIP Concierge</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-label-mono-detail text-secondary">call</span><span>+44 (0) 20 7946 0880</span></li><li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-label-mono-detail text-secondary">mail</span><span>concierge@auroracine.com</span></li><li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-label-mono-detail text-secondary">schedule</span><span>Dedicated Desk: 09:00 - 02:00</span></li></ul></div></div><div class="flex flex-col sm:flex-row items-center justify-between pt-space-lg gap-space-md"><span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">© 2025 Aurora Cine House Group Ltd. All rights reserved.</span><div class="flex items-center gap-space-lg font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#">Acoustic Specifications</a><a class="hover:text-primary transition-colors" href="#">Patron Privacy Charter</a><a class="hover:text-primary transition-colors" href="#">Terms of Admission</a></div></div></div></footer><script id="aurora-core">/* Aurora shared: movies, ads, cinematic trailer renderer.
+   OPTIONAL real video: set a file/URL per movie below (e.g. crimson:'trailers/crimson-harbor.mp4'); the hero and the full-screen player will use it. */
+var AUR_VIDEOS={crimson:'',mars:'',lantern:''};   /* your own mp4 files / URLs */
+var AUR_MIRROR=false;                             /* set true to flip left/right of the 3D hall */
+var AUR_YT={crimson:'',mars:'',lantern:''};       /* YouTube video IDs, e.g. 'dQw4w9WgXcQ' (hero + full-screen player) */
+var AUR_POSTERS={crimson:'',mars:'',lantern:''};  /* poster image URLs (or files next to the HTML) */
+var AUR_MV=[
+{k:'crimson',t:'CRIMSON HARBOR',tag:['EVERY HARBOR','HIDES A SECRET','ONE NIGHT','NO WAY BACK'],cert:'CERT 15',tl:'A dangerous coast. A deeper secret.',dur:'2h 38m',gen:'Neo-Noir Mystery Thriller',lang:'English & French Subtitles',t1:'Christie 4K Laser',t2:'Dolby Atmos 128-Ch',r:'9.4',aud:1,dir:'Elara Vance',cast:'Anya Lynch · Liam Rowe',syn:"When an enigmatic heiress slips into the mist-shrouded waters of Saint-Guénole, Scotland Yard's most reclusive detective unearths an elite continental syndicate shrouded beneath high-society silence."},
+{k:'mars',t:'ECHOES OF MARS',tag:['THE SIGNAL','CAME FROM BELOW','THEY ARE LISTENING','RUN'],cert:'CERT 12A',tl:'The signal was never meant to be answered.',dur:'2h 45m',gen:'Sci-Fi Epic',lang:'English',t1:'IMAX Laser 4K',t2:'Dolby Atmos 128-Ch',r:'9.1',aud:2,dir:'Marcus Thorne',cast:'Tariq Mehra · Sana Rao',syn:'A bio-acoustic surveyor hears a transmission beneath the Martian ice, and learns that something below has been waiting to be heard.'},
+{k:'lantern',t:'THE LAST LANTERN',tag:['ONE LIGHT','LEFT BURNING','A VILLAGE WAITS','BELIEVE'],cert:'CERT U',tl:'One light. Left burning.',dur:'2h 32m',gen:'Period Drama',lang:'Tamil',t1:'Barco 2K Laser',t2:'Dolby 7.1',r:'8.9',aud:1,dir:'Arjun Pillai',cast:'Meera Das · Kabir Nair',syn:'One lantern is left burning in a coastal village that waits for a ship that may never return.'}];
+var AUR_AD=6,AUR_TR=53,AUR_T0=AUR_MV.map(function(m){return m.t});
+function aurGlow(g,x,y,r,c){var q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,c);q.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=q;g.fillRect(x-r,y-r,r*2,r*2)}
+function aurTx(g,s,x,y,z,c,w,sp,al){g.save();g.globalAlpha=al==null?1:al;g.fillStyle=c||'#fff';g.font=(w||500)+' '+z+'px "Plus Jakarta Sans",Inter,system-ui,sans-serif';g.textAlign='center';try{g.letterSpacing=(sp||0)+'px'}catch(e){}g.fillText(s,x,y);g.restore()}
+function aurArt(g,W,H,m,t){var k=m.k,i,s;
+ if(k=='crimson'){s=g.createLinearGradient(0,0,0,H);s.addColorStop(0,'#070b14');s.addColorStop(.55,'#2a1a1c');s.addColorStop(.72,'#7a4426');s.addColorStop(1,'#0b0807');g.fillStyle=s;g.fillRect(0,0,W,H);aurGlow(g,W*.72,H*.27,H*.4,'rgba(255,196,150,.26)');
+  g.fillStyle='#120d0f';for(i=0;i<28;i++){var bh=H*(.1+.12*Math.abs(Math.sin(i*2.3)));g.fillRect(i*W/27,H*.72-bh,W/32,bh)}
+  g.strokeStyle='#0a0708';g.lineWidth=Math.max(2,W/420);for(i=0;i<7;i++){var mx=W*(.07+i*.14),mt=H*(.18+.05*(i%3));g.beginPath();g.moveTo(mx,H*.74);g.lineTo(mx,mt);g.moveTo(mx-W*.03,mt+H*.12);g.lineTo(mx+W*.05,mt+H*.1);g.stroke()}
+  for(i=0;i<46;i++)aurGlow(g,(i*137.5)%W,H*(.5+((i*53)%22)/100),H*.012+(i%5),'rgba(255,176,96,'+(.5+.3*Math.sin(t*2+i))+')');
+  for(i=0;i<3;i++){var fx=((t*16*(i+1)+i*420)%(W*1.7))-W*.35,fy=H*(.7+i*.05),fg=g.createRadialGradient(fx,fy,0,fx,fy,W*.5);fg.addColorStop(0,'rgba(190,180,170,.13)');fg.addColorStop(1,'rgba(190,180,170,0)');g.fillStyle=fg;g.fillRect(0,0,W,H)}
+  s=g.createLinearGradient(0,H*.74,0,H);s.addColorStop(0,'rgba(18,11,10,.95)');s.addColorStop(1,'#050405');g.fillStyle=s;g.fillRect(0,H*.74,W,H*.26);for(i=0;i<26;i++){g.fillStyle='rgba(255,170,90,'+(.05+.04*Math.sin(t*3+i))+')';g.fillRect((i*211)%W,H*.74,2+i%3,H*(.08+(i%5)*.03))}}
+ else if(k=='mars'){s=g.createLinearGradient(0,0,0,H);s.addColorStop(0,'#16070a');s.addColorStop(.5,'#9a4020');s.addColorStop(.8,'#c46a38');s.addColorStop(1,'#2a0d08');g.fillStyle=s;g.fillRect(0,0,W,H);for(i=0;i<70;i++){g.fillStyle='rgba(255,255,255,'+(.25+.25*Math.sin(t+i))+')';g.fillRect((i*173)%W,(i*97)%(H*.45),1.5,1.5)}aurGlow(g,W*.78,H*.3,H*.28,'rgba(255,200,150,.45)');
+  g.fillStyle='#4a1a10';g.beginPath();g.moveTo(0,H);for(i=0;i<=24;i++)g.lineTo(i*W/24,H*(.7+.04*Math.sin(i*.7)+.02*Math.sin(i*1.9)));g.lineTo(W,H);g.fill();g.fillStyle='#220a07';g.beginPath();g.moveTo(0,H);for(i=0;i<=24;i++)g.lineTo(i*W/24,H*(.82+.035*Math.sin(i*.9+2)));g.lineTo(W,H);g.fill();
+  var ax=W*.3,ay=H*.76;g.fillStyle='#0c0605';g.fillRect(ax-H*.03,ay-H*.1,H*.06,H*.1);g.beginPath();g.arc(ax,ay-H*.115,H*.034,0,7);g.fill();aurGlow(g,ax+H*.012,ay-H*.115,H*.03,'rgba(90,220,255,.55)');
+  for(i=0;i<4;i++){var rr=((t*70+i*90)%360)*H/428;g.strokeStyle='rgba(80,210,255,'+Math.max(0,.6-rr/(H*.9))+')';g.lineWidth=2;g.beginPath();g.ellipse(W*.7,H*.84,rr*1.6,rr*.4,0,0,7);g.stroke()}}
+ else{s=g.createLinearGradient(0,0,0,H);s.addColorStop(0,'#02080a');s.addColorStop(.6,'#0b2a24');s.addColorStop(1,'#030a08');g.fillStyle=s;g.fillRect(0,0,W,H);aurGlow(g,W*.2,H*.2,H*.3,'rgba(190,230,210,.12)');
+  g.fillStyle='#04100d';for(i=0;i<14;i++){var hx=W*(.35+i*.05),hh=H*(.08+.05*Math.abs(Math.sin(i*1.7)));g.beginPath();g.moveTo(hx,H*.8);g.lineTo(hx+W*.02,H*.8-hh);g.lineTo(hx+W*.045,H*.8);g.fill()}
+  g.fillStyle='#061612';g.fillRect(0,H*.78,W,H*.22);for(i=0;i<20;i++){g.fillStyle='rgba(160,230,200,'+(.04+.03*Math.sin(t*2+i))+')';g.fillRect((i*97)%W,H*.78+(i%6)*H*.03,W*.05,2)}
+  var fl=.8+.2*Math.sin(t*9)+.08*Math.sin(t*23);aurGlow(g,W*.3,H*.62,H*.55*fl,'rgba(255,184,90,.55)');aurGlow(g,W*.3,H*.62,H*.12,'rgba(255,230,170,.95)');g.fillStyle='#20100a';g.fillRect(W*.3-H*.018,H*.6,H*.036,H*.06);g.fillRect(W*.3-1,H*.56,2,H*.04);
+  for(i=0;i<46;i++){var fx2=(i*131+Math.sin(t*.7+i)*50+W)%W,fy2=H*(.3+((i*47)%50)/100)+Math.cos(t*.9+i)*14;aurGlow(g,fx2,fy2,H*.012,'rgba(255,230,120,'+(.3+.3*Math.sin(t*3+i))+')')}}}
+function aurFx(g,W,H,t,bars){var v=g.createRadialGradient(W/2,H/2,H*.35,W/2,H/2,Math.max(W,H)*.75);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.62)');g.fillStyle=v;g.fillRect(0,0,W,H);
+ for(var i=0;i<70;i++){g.fillStyle='rgba(255,255,255,'+(Math.random()*.06)+')';g.fillRect(Math.random()*W,Math.random()*H,1.4,1.4)}
+ var la=(t*.06)%.82,lk=g.createLinearGradient(0,0,W,H);lk.addColorStop(la,'rgba(255,200,140,0)');lk.addColorStop(la+.08,'rgba(255,200,140,.05)');lk.addColorStop(la+.16,'rgba(255,200,140,0)');g.fillStyle=lk;g.fillRect(0,0,W,H);
+ if(bars){g.fillStyle='#000';g.fillRect(0,0,W,H*.085);g.fillRect(0,H*.915,W,H*.085)}}
+/* mode 'teaser': art only. mode 'full': scripted trailer (AUR_TR seconds) */
+function aurCine(g,W,H,t,m,mode){
+ if(mode=='teaser'){var p=(t%8)/8;g.save();g.translate(W/2,H/2);g.scale(1.03+.07*p,1.03+.07*p);g.translate(-W/2,-H/2);aurArt(g,W,H,m,t);g.restore();aurFx(g,W,H,t,false);return}
+ var S=[[5,'st'],[8,'a',0],[8,'a',1],[8,'a',2],[6,'mt'],[7,'ti'],[6,'cr'],[5,'re']],u=t,i=0,n,w;while(i<S.length-1&&u>=S[i][0]){u-=S[i][0];i++}var d=S[i][0],ty=S[i][1],fa=Math.min(1,u/.8,(d-u)/.8);g.fillStyle='#000';g.fillRect(0,0,W,H);
+ if(ty=='st'){aurTx(g,'AURORA PICTURES',W/2,H/2,H*.075,'#d9ccaf',500,H*.012,fa);aurTx(g,'P R E S E N T S',W/2,H/2+H*.08,H*.028,'#8d8472',400,0,fa)}
+ else if(ty=='a'){n=S[i][2];var pp=u/d;g.save();g.translate(W/2,H/2);g.scale(1.02+.08*pp,1.02+.08*pp);g.translate(-W/2,-H/2);aurArt(g,W,H,m,t+n*9);g.restore();aurFx(g,W,H,t,true);aurTx(g,m.tag[n],W/2,H*.5,H*.11,'#fff',300,H*.012,fa)}
+ else if(ty=='mt'){var cut=Math.floor(u/.6),cl=(u%.6)/.6;g.save();g.translate(W/2,H/2);g.scale(1.05+.1*((cut*37)%5)/5,1.05+.1*((cut*37)%5)/5);g.translate(-W/2+((cut*53)%7-3)*W*.01,-H/2);aurArt(g,W,H,m,t*2.2+cut*3);g.restore();aurFx(g,W,H,t,true);g.fillStyle='rgba(255,255,255,'+Math.max(0,.5-cl*2)+')';g.fillRect(0,0,W,H);aurTx(g,m.tag[3],W/2,H*.5,H*.1,'#fff',300,H*.012,cut%2?.9:.0)}
+ else if(ty=='ti'){aurArt(g,W,H,m,t);g.fillStyle='rgba(0,0,0,.5)';g.fillRect(0,0,W,H);aurFx(g,W,H,t,true);aurGlow(g,W/2,H/2,H*.7,'rgba(201,189,165,'+(.12*fa)+')');aurTx(g,m.t,W/2,H*.52,H*.13,'#f4efe3',300,H*.02*(1+u*.12),fa);aurTx(g,m.gen.toUpperCase(),W/2,H*.62,H*.03,'#C9BDA5',500,H*.006,fa)}
+ else if(ty=='cr'){aurTx(g,'DIRECTED BY',W/2,H*.38,H*.03,'#8d8472',500,H*.006,fa);aurTx(g,m.dir.toUpperCase(),W/2,H*.47,H*.07,'#eee6d2',300,H*.01,fa);aurTx(g,'STARRING',W/2,H*.62,H*.03,'#8d8472',500,H*.006,fa);aurTx(g,m.cast.toUpperCase(),W/2,H*.7,H*.05,'#eee6d2',300,H*.008,fa)}
+ else{aurArt(g,W,H,m,t);g.fillStyle='rgba(0,0,0,.6)';g.fillRect(0,0,W,H);aurFx(g,W,H,t,true);aurTx(g,'IN CINEMAS NOW',W/2,H*.48,H*.09,'#f4efe3',300,H*.014,fa);aurTx(g,m.cert+' · BOOK AT AURORA CINE HOUSE',W/2,H*.58,H*.028,'#C9BDA5',500,H*.006,fa)}}
+function aurAd(g,W,H,i,w){g.save();g.scale(W/1024,H/428);var X=1024,Y=428;function bg(a,b){var q=g.createLinearGradient(0,0,X,Y);q.addColorStop(0,a);q.addColorStop(1,b);g.fillStyle=q;g.fillRect(0,0,X,Y)}
+ if(i==0){bg('#0d0e12','#2b2517');g.fillStyle='rgba(201,189,165,.18)';g.fillRect((w*260)%1300-200,0,70,Y);aurTx(g,'AURORA CINE HOUSE',X/2,Y/2,60,'#e8dfc9',500,6);aurTx(g,'LASER · ATMOS · LOUNGE SEATING',X/2,Y/2+42,20,'#C9BDA5',500,3)}
+ else if(i==1){bg('#5a0a14','#c4313a');for(var j=0;j<34;j++){g.fillStyle='rgba(255,255,255,.25)';g.beginPath();g.arc((j*97)%X,Y-((w*70+j*53)%(Y+20)),5+j%8,0,7);g.fill()}aurTx(g,'NOVA COLA',X/2,Y/2+12,78,'#fff',700);aurTx(g,'TASTE THE SPARK',X/2,Y/2+52,22,'#ffd9d9',500,3)}
+ else{bg('#06142e','#164a9c');for(var j2=0;j2<9;j2++){g.fillStyle='rgba(255,255,255,.75)';var h=50+Math.abs(Math.sin(j2+w))*170;g.fillRect(580+j2*46,Y-34-h,30,h)}aurTx(g,'SKYLINE BANK',280,Y/2,48,'#fff',700);aurTx(g,'RISE WITH US',280,Y/2+38,20,'#bcd4ff',500,3)}
+ g.textAlign='right';g.fillStyle='rgba(255,255,255,.7)';g.font='600 13px system-ui';g.fillText('ADVERTISEMENT',X-22,34);g.restore()}
+/* 3D screen: 6 s ad, then the full trailer, looping */
+function aurFrame(g,t,m){var u=t%(AUR_AD+AUR_TR);g.fillStyle='#000';g.fillRect(0,0,1024,428);if(u<AUR_AD)aurAd(g,1024,428,Math.floor(u/2)%3,u%2);else aurCine(g,1024,428,u-AUR_AD,m,'full')}
+
+function aurYtId(v){v=(v||'').trim();var m=/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([A-Za-z0-9_-]{11})/.exec(v);return m?m[1]:(/^[A-Za-z0-9_-]{11}$/.test(v)?v:'')}
+function aurLoadMedia(){try{var M=JSON.parse(localStorage.getItem('aur-media')||'{}');AUR_MV.forEach(function(m){var o=M[m.k];if(!o)return;if(o.t)m.t=o.t.toUpperCase();AUR_YT[m.k]=o.yt||AUR_YT[m.k];if(o.yt&&!AUR_POSTERS[m.k])AUR_POSTERS[m.k]='https://i.ytimg.com/vi/'+o.yt+'/hqdefault.jpg'})}catch(e){}}
+function aurPosters(){[].forEach.call(document.querySelectorAll('img[data-mv]'),function(i){var u=AUR_POSTERS[i.getAttribute('data-mv')];if(u){i.src=u;i.style.objectFit='cover'}})}
+aurLoadMedia();aurPosters();
+</script><script>/* Home: full-bleed cinematic teaser backdrop (changes per movie) + full-screen trailer player */
+(function(){
+var sec=document.querySelector('section');if(!sec)return;
+var bd=sec.querySelector('.absolute.inset-0.bg-cover');if(!bd)return;
+bd.style.backgroundImage='none';
+var cv=document.createElement('canvas');cv.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.35) saturate(1.1)';bd.appendChild(cv);bd.parentElement.style.minHeight=innerWidth<700?'max(92vh,900px)':'max(calc(92vh + 230px),1020px)';
+var g=cv.getContext('2d'),H={},vids={};
+var yts={};function cover(){var cw=bd.clientWidth,ch=bd.clientHeight,w=Math.max(cw,ch*16/9);for(var k in yts){yts[k].style.width=w+'px';yts[k].style.height=(w*9/16)+'px'}}
+function size(){cover();var w=Math.min(1600,Math.max(640,bd.clientWidth)),h=Math.round(w*bd.clientHeight/Math.max(1,bd.clientWidth));if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}}
+['pill','rate','title','tl','cert','dur','gen','lang','t1','t2','syn'].forEach(function(k){H[k]=document.querySelector('[data-h="'+k+'"]')});
+AUR_MV.forEach(function(m){if(AUR_VIDEOS[m.k]){var v=document.createElement('video');v.src=AUR_VIDEOS[m.k];v.muted=true;v.loop=true;v.playsInline=true;v.preload='auto';v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s';bd.appendChild(v);vids[m.k]=v}});
+var cur=-1,T0=performance.now();
+function cap(s){return s.toLowerCase().replace(/\b\w/g,function(c){return c.toUpperCase()}).replace(' Of ',' of ')}
+function put(i){var m=AUR_MV[i];H.pill&&(H.pill.textContent=' NOW SHOWING • THEATER AUDITORIUM '+m.aud+' ');H.rate&&(H.rate.textContent=m.r+' CRITICAL ACCLAIM');H.title&&(H.title.textContent=cap(m.t));H.tl&&(H.tl.textContent=m.tl);H.cert&&(H.cert.textContent=m.cert);H.dur&&(H.dur.textContent=m.dur);H.gen&&(H.gen.textContent=m.gen);H.lang&&(H.lang.textContent=m.lang);H.t1&&(H.t1.textContent=m.t1);H.t2&&(H.t2.textContent=m.t2);H.syn&&(H.syn.textContent=m.syn)}
+function ytShow(k){Object.keys(yts).forEach(function(o){if(o!==k){var f=yts[o];f.style.opacity=0;setTimeout(function(){if(f.parentNode&&yts[o]===f&&o!==AUR_MV[cur].k){f.remove();delete yts[o]}},1000)}});var id=AUR_YT[k];if(id&&!yts[k]){var f=document.createElement('iframe');f.setAttribute('allow','autoplay; encrypted-media; picture-in-picture');f.setAttribute('tabindex','-1');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=1&controls=0&loop=1&playlist='+id+'&playsinline=1&modestbranding=1&rel=0&disablekb=1';f.style.cssText='position:absolute;left:50%;top:50%;border:0;pointer-events:none;opacity:0;transition:opacity .9s;transform:translate(-50%,-50%)';bd.appendChild(f);yts[k]=f;cover();setTimeout(function(){f.style.opacity=1},1200)}else if(yts[k])yts[k].style.opacity=1}
+function set(i){var first=cur<0;cur=i;window.aurHeroMovie=i;ytShow(AUR_MV[i].k);if(first){put(i)}else{[].forEach.call(document.querySelectorAll('[data-h]'),function(e){e.style.opacity=0});setTimeout(function(){put(i);[].forEach.call(document.querySelectorAll('[data-h]'),function(e){e.style.opacity=1})},420)}
+ Object.keys(vids).forEach(function(k){var on=k==AUR_MV[i].k;vids[k].style.opacity=on?1:0;if(on)vids[k].play().catch(function(){})})}
+function loop(now){requestAnimationFrame(loop);if(document.getElementById('aurp').className.indexOf('on')>-1)return;size();var t=(now-T0)/1000,c=Math.floor(t/12)%AUR_MV.length,l=t%12;offer(l,c);if(c!==cur)set(c);var W=cv.width,Hh=cv.height;
+ if(l<1.2){var pv=AUR_MV[(c+AUR_MV.length-1)%AUR_MV.length];aurCine(g,W,Hh,12+l,pv,'teaser')}
+ g.save();g.globalAlpha=l<1.2?l/1.2:1;aurCine(g,W,Hh,l+c*2,AUR_MV[c],'teaser');g.restore()}
+/* ---------- full-screen player ---------- */
+var P=document.createElement('div');P.id='aurp';P.innerHTML='<canvas id="aurp-cv" width="1600" height="670"></canvas><video id="aurp-v" playsinline></video><div class="aurp-top"><span class="aurp-b">AURORA</span><span id="aurp-t"></span></div><div class="aurp-bar"><button id="aurp-play" class="apill">❚❚</button><div id="aurp-prog"><i></i></div><span id="aurp-time">0:00</span><button id="aurp-skip" class="apill">SKIP AD ›</button><button id="aurp-fs" class="apill">⛶</button><button id="aurp-x" class="apill">✕</button></div>';document.documentElement.appendChild(P);
+var py=null,pc=document.getElementById('aurp-cv'),pg=pc.getContext('2d'),pv=document.getElementById('aurp-v'),pt=0,play=true,pm=null,pl=0,adI=0,fsOK=true;
+function $(i){return document.getElementById(i)}
+function fmt(s){s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
+function openP(){pm=AUR_MV[window.aurHeroMovie||0];pt=0;play=true;adI=Math.floor(Math.random()*3);$('aurp-t').textContent=cap(pm.t)+' · Official Trailer';P.className='on';var vs=AUR_VIDEOS[pm.k];var yt=AUR_YT[pm.k];pv.style.display=vs&&!yt?'block':'none';pc.style.display=vs||yt?'none':'block';if(py){py.remove();py=null}if(yt){py=document.createElement('iframe');py.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen');py.setAttribute('allowfullscreen','');py.src='https://www.youtube-nocookie.com/embed/'+yt+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';py.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0;background:#000';P.insertBefore(py,P.firstChild)}document.querySelector('.aurp-bar').style.display=yt?'none':'flex';if(vs){pv.src=vs;pv.controls=true;pv.play().catch(function(){})}
+ try{(P.requestFullscreen||P.webkitRequestFullscreen).call(P)}catch(e){}pl=performance.now();requestAnimationFrame(ploop)}
+function closeP(){P.className='';pv.pause();if(py){py.remove();py=null}try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}}
+function ploop(now){if(P.className.indexOf('on')<0)return;requestAnimationFrame(ploop);var dt=Math.min(.1,(now-pl)/1000);pl=now;if(!AUR_VIDEOS[pm.k]&&!AUR_YT[pm.k]){if(play&&pt<AUR_AD+AUR_TR)pt+=dt;var W=pc.width,Hh=pc.height;pg.fillStyle='#000';pg.fillRect(0,0,W,Hh);
+  if(pt<AUR_AD){aurAd(pg,W,Hh,adI,pt)}else{aurCine(pg,W,Hh,Math.min(AUR_TR-.01,pt-AUR_AD),pm,'full')}
+  $('aurp-skip').style.display=pt<AUR_AD?'inline-block':'none';$('aurp-skip').disabled=pt<3;$('aurp-skip').textContent=pt<3?'SKIP AD IN '+Math.ceil(3-pt):'SKIP AD ›';
+  $('aurp-prog').firstChild.style.width=(pt/(AUR_AD+AUR_TR)*100)+'%';$('aurp-time').textContent=fmt(pt)+' / '+fmt(AUR_AD+AUR_TR);$('aurp-play').textContent=pt>=AUR_AD+AUR_TR?'↻':play?'❚❚':'▶'}else{$('aurp-skip').style.display='none'}}
+$('aurp-play').onclick=function(){if(pt>=AUR_AD+AUR_TR){pt=AUR_AD;play=true}else play=!play};$('aurp-skip').onclick=function(){pt=AUR_AD};$('aurp-x').onclick=closeP;
+$('aurp-fs').onclick=function(){try{document.fullscreenElement?document.exitFullscreen():(P.requestFullscreen||P.webkitRequestFullscreen).call(P)}catch(e){}};
+$('aurp-prog').onclick=function(e){var r=this.getBoundingClientRect();pt=Math.max(0,Math.min(.999,(e.clientX-r.left)/r.width))*(AUR_AD+AUR_TR)};
+document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement&&P.className.indexOf('on')>-1&&fsOK){/* stay open in windowed mode */}});
+document.addEventListener('keydown',function(e){if(e.key=='Escape')closeP();if(e.key==' '&&P.className.indexOf('on')>-1){e.preventDefault();$('aurp-play').click()}});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button');if(b&&/watch trailer/i.test(b.textContent.replace(/\s+/g,' '))){e.preventDefault();e.stopPropagation();openP()}},true);
+
+/* ---------- offers shown in the middle of each trailer ---------- */
+var OFF=[['4DX NIGHTS','Book Screen 3 tonight and get 15% off','Use code AURORA15'],['WEEKEND COMBO','Popcorn + cola for ₹199 with any ticket','Add at checkout'],['BANK OFFER','10% cashback with Skyline Bank cards','Valid on all screens']],oe=document.createElement('div');oe.className='aur-offer';oe.innerHTML='<small></small><b></b><span></span>';bd.parentElement.appendChild(oe);var oc=-1;
+function offer(l,c){var on=l>5&&l<10.5;if(c!==oc){oc=c;var o=OFF[c%OFF.length];oe.children[0].textContent='OFFER · '+o[0];oe.children[1].textContent=o[1];oe.children[2].textContent=o[2]}oe.classList.toggle('on',on)}
+/* ---------- trailer links panel (paste YouTube links; poster is taken from the trailer thumbnail) ---------- */
+function retitle(){AUR_MV.forEach(function(m,i){var o=AUR_T0[i];if(m.t===o)return;var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n,L=[];while(n=w.nextNode())L.push(n);L.forEach(function(n){if(n.parentNode&&/SCRIPT|STYLE|INPUT|TEXTAREA/.test(n.parentNode.nodeName))return;var re=new RegExp(o.replace(/ /g,'\\s+'),'ig');if(re.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(re,function(x){return x===x.toUpperCase()?m.t:cap(m.t)})});AUR_T0[i]=m.t})}
+var mb=document.createElement('button');mb.className='aur-mbtn';mb.innerHTML='▶ ADD TRAILER LINKS';bd.parentElement.appendChild(mb);
+mb.onclick=function(){var M={};try{M=JSON.parse(localStorage.getItem('aur-media')||'{}')}catch(e){}var d=document.createElement('div');d.className='modal-aur';d.innerHTML='<div class="aur-panel"><h3>Trailer links</h3><p>Paste a YouTube link for each movie (optionally rename it). The poster is taken from the trailer thumbnail and the hero plays the trailer. Leave blank to use the built-in teaser.</p>'+AUR_MV.map(function(m){var o=M[m.k]||{};return'<label>'+cap(AUR_T0[AUR_MV.indexOf(m)])+'</label><input data-k="'+m.k+'" data-f="t" placeholder="Movie title (optional)" value="'+(o.t||'')+'"><input data-k="'+m.k+'" data-f="yt" placeholder="https://www.youtube.com/watch?v=…" value="'+(o.yt?'https://youtu.be/'+o.yt:'')+'">'}).join('')+'<div class="aur-row"><button class="btng" id="aur-x">Cancel</button><button class="btnc" id="aur-s">Save</button></div><div class="aur-note" id="aur-n"></div></div>';document.documentElement.appendChild(d);
+ d.querySelector('#aur-x').onclick=function(){d.remove()};d.querySelector('#aur-s').onclick=function(){var R={},bad=0;[].forEach.call(d.querySelectorAll('input'),function(i){var k=i.dataset.k;R[k]=R[k]||{};if(i.dataset.f=='t')R[k].t=i.value.trim();else{var id=aurYtId(i.value);if(i.value.trim()&&!id)bad=1;R[k].yt=id}});
+  if(bad){d.querySelector('#aur-n').textContent='One of the links is not a valid YouTube link.';return}
+  try{localStorage.setItem('aur-media',JSON.stringify(R))}catch(e){}
+  AUR_MV.forEach(function(m){var o=R[m.k]||{};if(o.t)m.t=o.t.toUpperCase();AUR_YT[m.k]=o.yt||'';AUR_POSTERS[m.k]=o.yt?'https://i.ytimg.com/vi/'+o.yt+'/hqdefault.jpg':''; if(yts[m.k]){yts[m.k].remove();delete yts[m.k]}});
+  aurPosters();retitle();if(cur>=0){put(cur);ytShow(AUR_MV[cur].k)}d.remove()}};
+aurLoadMedia();retitle();
+window.aurOpenTrailer=openP;requestAnimationFrame(loop)})();
+</script><script id="aurora-nav">
+/* Navigation wiring only. No visual or data changes. */
+(function(){
+var PAGE="home",F={home:"index.html",s1:"screen1.html",s2:"screen2.html",s3:"screen3.html"};
+function go(k){if(window.parent!==window){parent.postMessage({auroraGo:k},"*")}else{location.href=F[k]}}
+function tx(el){return(el.textContent||"").replace(/\s+/g," ").trim()}
+function pill(b){var t=tx(b);return /\d\d:\d\d/.test(t)&&/Screen\s*([123])\b/.test(t)}
+function scr(b){return "s"+/Screen\s*([123])\b/.exec(tx(b))[1]}
+document.addEventListener("click",function(e){
+ var a=e.target.closest&&e.target.closest("a"),b=e.target.closest&&e.target.closest("button");
+ if(PAGE==="home"){
+  if(b&&pill(b)){e.preventDefault();go(scr(b));return}
+  if(a&&/^Reserve Seats/.test(tx(a))){var n=a;while(n&&n!==document.body){var ps=[].filter.call(n.querySelectorAll("button"),pill);
+   if(ps.length){var s=ps.filter(function(p){return /bg-secondary-container/.test(p.className)})[0]||ps[0];e.preventDefault();go(scr(s));return}n=n.parentElement}}
+ }else if(a){var x=tx(a);if(/Back to Movies|^Home$|^Movies$|^AuroraCine House$/.test(x)){e.preventDefault();go("home")}}
+},true);
+})();
+</script>
+</body></html>
