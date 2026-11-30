@@ -21,3 +21,15 @@ Home
 - "ADD TRAILER LINKS" button: paste a YouTube link per movie (and optionally a new title). The hero plays that trailer, the full-screen player
   uses it, and the movie poster is taken from the trailer thumbnail. Saved in the browser (localStorage).
 - I did not pre-fill trailer IDs: searching returned a mix of official, fan-made and AI-made uploads and I could not confirm an official one.
+
+
+## Responsive, booking and screen media update
+- Removed page-level browser zoom and added responsive layouts for small phones, tablets and desktop widths.
+- Made Movies, About and Offers navigation available on mobile and linked to working homepage sections.
+- Added dedicated About and Offers sections on the homepage.
+- Synchronized all auditorium pages with the homepage's Kalki 2898 AD, Jawan and RRR metadata, posters and official trailer IDs.
+- Saved the selected movie when a user chooses an auditorium, then used that selection in the 3D hall instead of defaulting to Kalki.
+- Fixed the Screen 1 seat tooltip so it measures and clamps itself inside the seat-map container, including edge seats.
+- Increased curved screen tessellation and aligned the screen and bezel to the same center to reduce visible seams.
+- Added a 3D screen-media player with official film trailers and real campaign videos from Coca-Cola India and Samsung India. YouTube is rendered in a browser overlay because its cross-origin player cannot be used as a direct WebGL video texture.
+- Added safe-area-aware mobile HUD, player and modal layouts. Source checks completed; physical-device visual testing remains necessary.
