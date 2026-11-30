@@ -240,7 +240,7 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 <h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
                       Kalki 2898 AD
                     </h3>
-<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">15</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">U/A</span>
 </div>
 <div class="flex items-center gap-1.5 text-secondary">
 <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
@@ -349,7 +349,7 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 <h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
                       Jawan
                     </h3>
-<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">12A</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">U/A</span>
 </div>
 <div class="flex items-center gap-1.5 text-secondary">
 <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
@@ -458,7 +458,7 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 <h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
                       RRR
                     </h3>
-<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">18</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">U/A</span>
 </div>
 <div class="flex items-center gap-1.5 text-secondary">
 <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
@@ -876,7 +876,7 @@ function size(){cover();var w=Math.min(1600,Math.max(640,bd.clientWidth)),h=Math
 ['pill','rate','title','tl','cert','dur','gen','lang','t1','t2','syn'].forEach(function(k){H[k]=document.querySelector('[data-h="'+k+'"]')});
 AUR_MV.forEach(function(m){if(AUR_VIDEOS[m.k]){var v=document.createElement('video');v.src=AUR_VIDEOS[m.k];v.muted=true;v.loop=true;v.playsInline=true;v.preload='auto';v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s';bd.appendChild(v);vids[m.k]=v}});
 var cur=-1,T0=performance.now();
-function cap(s){return s.toLowerCase().replace(/\b\w/g,function(c){return c.toUpperCase()}).replace(' Of ',' of ')}
+function cap(s){return s.toLowerCase().replace(/\b\w/g,function(c){return c.toUpperCase()}).replace(' Of ',' of ').replace('Kalki 2898 Ad','Kalki 2898 AD').replace(/\bRrr\b/g,'RRR')}
 function put(i){var m=AUR_MV[i];H.pill&&(H.pill.textContent=' NOW SHOWING • THEATER AUDITORIUM '+m.aud+' ');H.rate&&(H.rate.textContent=m.r+' CINEMA SELECTION');H.title&&(H.title.textContent=cap(m.t));H.tl&&(H.tl.textContent=m.tl);H.cert&&(H.cert.textContent=m.cert);H.dur&&(H.dur.textContent=m.dur);H.gen&&(H.gen.textContent=m.gen);H.lang&&(H.lang.textContent=m.lang);H.t1&&(H.t1.textContent=m.t1);H.t2&&(H.t2.textContent=m.t2);H.syn&&(H.syn.textContent=m.syn)}
 function ytShow(k){Object.keys(yts).forEach(function(o){if(o!==k){var f=yts[o];f.style.opacity=0;setTimeout(function(){if(f.parentNode&&yts[o]===f&&o!==AUR_MV[cur].k){f.remove();delete yts[o]}},1000)}});var id=AUR_YT[k];if(id&&!yts[k]){var f=document.createElement('iframe');f.setAttribute('allow','autoplay; encrypted-media; picture-in-picture');f.setAttribute('tabindex','-1');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=1&controls=0&loop=1&playlist='+id+'&playsinline=1&modestbranding=1&rel=0&disablekb=1';f.style.cssText='position:absolute;left:50%;top:50%;border:0;pointer-events:none;opacity:0;transition:opacity .9s;transform:translate(-50%,-50%)';bd.appendChild(f);yts[k]=f;cover();setTimeout(function(){f.style.opacity=1},1200)}else if(yts[k])yts[k].style.opacity=1}
 function set(i){var first=cur<0;cur=i;window.aurHeroMovie=i;ytShow(AUR_MV[i].k);if(first){put(i)}else{[].forEach.call(document.querySelectorAll('[data-h]'),function(e){e.style.opacity=0});setTimeout(function(){put(i);[].forEach.call(document.querySelectorAll('[data-h]'),function(e){e.style.opacity=1})},420)}
