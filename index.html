@@ -23,7 +23,6 @@ body{transition:transform .7s cubic-bezier(.6,0,.2,1),filter .7s,opacity .7s}bod
 #aurp-prog{flex:1;height:4px;border-radius:3px;background:rgba(255,255,255,.18);cursor:pointer;position:relative}#aurp-prog i{display:block;height:100%;width:0;border-radius:3px;background:linear-gradient(90deg,#8d7c55,#e0d5bd)}#aurp-skip:disabled{opacity:.55}
 body.aur-seat main.pt-20{padding-top:7.4rem!important}
 
-.aur-mbtn{position:absolute;right:max(16px,calc(50% - 640px));top:118px;z-index:15;border:1px solid rgba(255,255,255,.16);border-top-color:rgba(255,255,255,.32);background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04));backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:#F5F5F7;border-radius:30px;padding:8px 16px;font:600 10.5px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:.16em;cursor:pointer}.aur-mbtn:hover{background:rgba(255,255,255,.2)}
 .aur-offer{position:absolute;right:max(16px,calc(50% - 640px));top:170px;z-index:15;width:min(300px,calc(100% - 32px));padding:14px 18px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,.04));backdrop-filter:blur(26px) saturate(170%);-webkit-backdrop-filter:blur(26px) saturate(170%);border:1px solid rgba(255,255,255,.14);border-top-color:rgba(255,255,255,.34);box-shadow:0 18px 50px rgba(0,0,0,.5);opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s;pointer-events:none}.aur-offer.on{opacity:1;transform:none}
 .aur-offer small{display:block;font:700 10px "Plus Jakarta Sans",sans-serif;letter-spacing:.22em;color:#C9BDA5}.aur-offer b{display:block;font:500 16px "Plus Jakarta Sans",sans-serif;margin:5px 0 2px;color:#F5F5F7}.aur-offer span{font-size:12px;color:#9296A1}
 .modal-aur{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;padding:16px;z-index:2147483100;backdrop-filter:blur(8px)}
@@ -58,22 +57,22 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 </div>
 <div class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container/40 backdrop-blur-xl">
 <span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
-<span data-h="rate" class="font-label-mono-detail text-label-mono-detail text-primary font-semibold">9.4 CRITICAL ACCLAIM</span>
+<span data-h="rate" class="font-label-mono-detail text-label-mono-detail text-primary font-semibold">FEATURED CRITICAL ACCLAIM</span>
 </div>
 </div>
 <!-- Movie Title with Editorial Typography -->
 <div class="space-y-space-xs max-w-4xl">
 <h1 data-h="title" class="font-display-hero text-display-hero-mobile md:text-display-hero text-primary tracking-tight font-light uppercase">
-            Crimson Harbor
+            Kalki 2898 AD
           </h1>
 <p data-h="tl" class="font-title-editorial text-title-editorial text-secondary tracking-[0.16em] uppercase">
-            A dangerous coast. A deeper secret.
+            Everything is about to change.
           </p>
 </div>
 <!-- Metadata Strip -->
 <div class="flex flex-wrap items-center gap-x-space-md gap-y-2 text-on-surface-variant font-label-mono-detail text-label-mono-detail">
-<span data-h="cert" class="px-2 py-0.5 rounded-md bg-surface-container-highest text-primary font-semibold">CERT 15</span>
-<span data-h="dur" class="text-secondary font-semibold">2h 38m</span>
+<span data-h="cert" class="px-2 py-0.5 rounded-md bg-surface-container-highest text-primary font-semibold">U/A</span>
+<span data-h="dur" class="text-secondary font-semibold">2h 55m</span>
 <span>•</span>
 <span data-h="gen">Neo-Noir Mystery Thriller</span>
 <span>•</span>
@@ -97,9 +96,9 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 <span class="material-symbols-outlined text-base transition-transform group-hover:translate-x-1">arrow_forward</span>
 </a>
 <!-- Secondary Trailer CTA -->
-<button class="inline-flex items-center gap-space-sm px-space-lg py-3.5 rounded-full bg-surface-container/70 backdrop-blur-2xl text-primary font-title-editorial text-title-editorial tracking-[0.1em] hover:bg-surface-container-high transition-all shadow-[0_8px_24px_rgba(0,0,0,0.5)]" onclick="document.getElementById('trailer-modal').classList.remove('hidden')" type="button">
+<button class="inline-flex items-center gap-space-sm px-space-lg py-3.5 rounded-full bg-surface-container/70 backdrop-blur-2xl text-primary font-title-editorial text-title-editorial tracking-[0.1em] hover:bg-surface-container-high transition-all shadow-[0_8px_24px_rgba(0,0,0,0.5)]" onclick="window.aurOpenTrailer && window.aurOpenTrailer()" type="button">
 <span class="material-symbols-outlined text-secondary text-xl">play_circle</span>
-<span>WATCH TRAILER</span>
+<span>WATCH OFFICIAL TRAILER</span>
 <span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant ml-1">2:45</span>
 </button>
 </div>
@@ -215,13 +214,13 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 </div>
 <!-- Film Showcase Stack -->
 <div class="flex flex-col gap-space-lg">
-<!-- Film Card 1: Crimson Harbor -->
+<!-- Film Card 1: Kalki 2898 AD -->
 <article class="group relative rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-md sm:p-space-lg transition-all duration-300 hover:bg-surface-container shadow-[0_20px_40px_rgba(0,0,0,0.6)]">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
 <!-- Movie Poster with Ratio 0.75 -->
 <div class="lg:col-span-3 sm:max-w-xs lg:max-w-none mx-auto w-full">
 <div class="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high group-hover:scale-[1.02] transition-transform duration-500">
-<img data-mv="crimson" class="w-full h-full object-cover" data-alt="Official premiere portrait movie poster for 'Crimson Harbor' directed by Elara Vance. A solitary silhouette in a vintage trench coat and fedora walks along a rain-slicked wooden pier overlooking foggy harbor waters with moored fishing boats and warm glowing streetlamps, moody neo-noir atmospheric lighting." src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237a1022%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff7a3c%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ECRIMSON%20HARBOR%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3E%3C/text%3E%3C/svg%3E"/>
+<img data-mv="crimson" class="w-full h-full object-cover" alt="Kalki 2898 AD official theatrical poster" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237a1022%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff7a3c%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ECRIMSON%20HARBOR%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3E%3C/text%3E%3C/svg%3E"/>
 <!-- Floating Format Badges -->
 <div class="absolute top-3 left-3 flex flex-col gap-1.5">
 <span class="px-2.5 py-1 rounded-md bg-surface-container-lowest/80 backdrop-blur-md font-label-caps text-[10px] text-secondary tracking-widest font-semibold">
@@ -239,27 +238,27 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 <div class="flex flex-wrap items-center justify-between gap-space-sm">
 <div class="flex items-center gap-3">
 <h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
-                      Crimson Harbor
+                      Kalki 2898 AD
                     </h3>
 <span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">15</span>
 </div>
 <div class="flex items-center gap-1.5 text-secondary">
 <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="font-headline-sm text-headline-sm text-primary">9.4</span>
-<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">/ 10 IMDb</span>
+<span class="font-headline-sm text-headline-sm text-primary">FEATURED</span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">AURORA PICK</span>
 </div>
 </div>
 <div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-mono-detail text-label-mono-detail text-on-surface-variant">
-<span class="text-primary font-medium">Dir. Elara Vance</span>
+<span class="text-primary font-medium">Dir. Nag Ashwin</span>
 <span>•</span>
-<span>Starring Anna Lynch, Liam Reed</span>
+<span>Starring Prabhas, Amitabh Bachchan, Kamal Haasan, Deepika Padukone</span>
 <span>•</span>
-<span>2h 38m</span>
+<span>2h 55m</span>
 <span>•</span>
 <span class="text-secondary font-medium">Auditorium 1 (Christie 4K Dual Laser)</span>
 </div>
 <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2 sm:line-clamp-none">
-                  A high-society disappearance unspools a web of geopolitical extortion along the Breton coast. Max Richter’s melancholic orchestral score mixed natively for 128 discrete Dolby Atmos ceiling conduits.
+                  Centuries into the future, a prophecy signals the rebirth of an avatar. A warrior must protect the one who could change the fate of a dystopian world.
                 </p>
 </div>
 <!-- Real-time Showtimes Array -->
@@ -325,13 +324,13 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 </div>
 </div>
 </article>
-<!-- Film Card 2: Echoes of Mars -->
+<!-- Film Card 2: Jawan -->
 <article class="group relative rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-md sm:p-space-lg transition-all duration-300 hover:bg-surface-container shadow-[0_20px_40px_rgba(0,0,0,0.6)]">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
 <!-- Movie Poster with Ratio 0.75 -->
 <div class="lg:col-span-3 sm:max-w-xs lg:max-w-none mx-auto w-full">
 <div class="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high group-hover:scale-[1.02] transition-transform duration-500">
-<img data-mv="mars" alt="Echoes of Mars Poster" class="w-full h-full object-cover" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2310306b%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233ccbff%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3EECHOES%20OF%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3EMARS%3C/text%3E%3C/svg%3E"/>
+<img data-mv="mars" alt="Jawan official theatrical poster" class="w-full h-full object-cover" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2310306b%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233ccbff%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3EECHOES%20OF%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3EMARS%3C/text%3E%3C/svg%3E"/>
 <div class="absolute top-3 left-3 flex flex-col gap-1.5">
 <span class="px-2.5 py-1 rounded-md bg-surface-container-lowest/80 backdrop-blur-md font-label-caps text-[10px] text-secondary tracking-widest font-semibold">
                     IMAX LASER 3D
@@ -348,27 +347,27 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 <div class="flex flex-wrap items-center justify-between gap-space-sm">
 <div class="flex items-center gap-3">
 <h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
-                      Echoes of Mars
+                      Jawan
                     </h3>
 <span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">12A</span>
 </div>
 <div class="flex items-center gap-1.5 text-secondary">
 <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="font-headline-sm text-headline-sm text-primary">9.1</span>
-<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">/ 10 IMDb</span>
+<span class="font-headline-sm text-headline-sm text-primary">FEATURED</span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">AURORA PICK</span>
 </div>
 </div>
 <div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-mono-detail text-label-mono-detail text-on-surface-variant">
-<span class="text-primary font-medium">Dir. Marcus Thorne</span>
+<span class="text-primary font-medium">Dir. Atlee</span>
 <span>•</span>
-<span>Starring Elena Rostova, Tariq Mansour</span>
+<span>Starring Shah Rukh Khan, Nayanthara, Vijay Sethupathi, Deepika Padukone</span>
 <span>•</span>
-<span>2h 45m</span>
+<span>2h 49m</span>
 <span>•</span>
 <span class="text-secondary font-medium">Auditorium 2 (Curved Horizon 70mm Screen)</span>
 </div>
 <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2 sm:line-clamp-none">
-                  A stranded bio-acoustic surveyor encounters non-terrestrial resonance deep inside Martian basalt canyons. Recorded with custom 64-track analog hydrophones and projected at 48 frames per second.
+                  An emotional action thriller about a man determined to rectify the wrongs in society, starring Shah Rukh Khan and directed by Atlee.
                 </p>
 </div>
 <!-- Showtimes Array -->
@@ -434,13 +433,13 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 </div>
 </div>
 </article>
-<!-- Film Card 3: The Last Lantern -->
+<!-- Film Card 3: RRR -->
 <article class="group relative rounded-3xl bg-surface-container/70 backdrop-blur-2xl p-space-md sm:p-space-lg transition-all duration-300 hover:bg-surface-container shadow-[0_20px_40px_rgba(0,0,0,0.6)]">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
 <!-- Movie Poster with Ratio 0.75 -->
 <div class="lg:col-span-3 sm:max-w-xs lg:max-w-none mx-auto w-full">
 <div class="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high group-hover:scale-[1.02] transition-transform duration-500">
-<img data-mv="lantern" alt="The Last Lantern Poster" class="w-full h-full object-cover" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230f4a38%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239dff6a%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ETHE%20LAST%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ELANTERN%3C/text%3E%3C/svg%3E"/>
+<img data-mv="lantern" alt="RRR official theatrical poster" class="w-full h-full object-cover" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230f4a38%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239dff6a%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.15%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%22.85%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22120%22%20r%3D%2246%22%20fill%3D%22%23fff%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M0%20270%20Q75%20240%20150%20262%20T300%20250%20V400%20H0Z%22%20fill%3D%22%23000%22%20opacity%3D%22.35%22/%3E%3Crect%20width%3D%22300%22%20height%3D%22400%22%20fill%3D%22url%28%23s%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22284%22%20height%3D%22384%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23C9BDA5%22%20stroke-opacity%3D%22.45%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22330%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ETHE%20LAST%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22364%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%20letter-spacing%3D%222%22%3ELANTERN%3C/text%3E%3C/svg%3E"/>
 <div class="absolute top-3 left-3 flex flex-col gap-1.5">
 <span class="px-2.5 py-1 rounded-md bg-surface-container-lowest/80 backdrop-blur-md font-label-caps text-[10px] text-secondary tracking-widest font-semibold">
                     70MM ANALOG
@@ -457,27 +456,27 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 <div class="flex flex-wrap items-center justify-between gap-space-sm">
 <div class="flex items-center gap-3">
 <h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">
-                      The Last Lantern
+                      RRR
                     </h3>
 <span class="px-2 py-0.5 rounded bg-surface-container-high font-label-mono-detail text-label-mono-detail text-secondary font-medium">18</span>
 </div>
 <div class="flex items-center gap-1.5 text-secondary">
 <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="font-headline-sm text-headline-sm text-primary">8.9</span>
-<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">/ 10 IMDb</span>
+<span class="font-headline-sm text-headline-sm text-primary">FEATURED</span>
+<span class="font-label-mono-detail text-label-mono-detail text-on-surface-variant">AURORA PICK</span>
 </div>
 </div>
 <div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-label-mono-detail text-label-mono-detail text-on-surface-variant">
-<span class="text-primary font-medium">Dir. Arthur Pendelton</span>
+<span class="text-primary font-medium">Dir. S. S. Rajamouli</span>
 <span>•</span>
-<span>Starring Charlotte Vane, Sir Anthony Cross</span>
+<span>Starring N. T. Rama Rao Jr., Ram Charan, Ajay Devgn, Alia Bhatt</span>
 <span>•</span>
-<span>2h 14m</span>
+<span>3h 02m</span>
 <span>•</span>
 <span class="text-secondary font-medium">Auditorium 3 (4DX Motion)</span>
 </div>
 <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2 sm:line-clamp-none">
-                  A gaslit procedural following the vanishing of an antiquarian in Victorian Prague. Projected directly from the filmmaker's preserved 5-perforation 70mm archival celluloid reel.
+                  Two legendary revolutionaries return home after a journey far away, joining forces to fight back against British colonial rule in 1920s India.
                 </p>
 </div>
 <!-- Showtimes Array -->
@@ -553,7 +552,7 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 <div class="space-y-1">
 <span class="font-label-caps text-label-caps text-secondary tracking-[0.2em] uppercase">Interactive Seating Experience</span>
 <h3 class="font-headline-lg text-headline-sm sm:text-headline-lg text-primary tracking-tight">Auditorium 1 • Director's Salon</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Crimson Harbor • 06:30 PM • Row G VIP Center Selected</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Kalki 2898 AD • 06:30 PM • Row G VIP Center Selected</p>
 </div>
 <!-- Seating Legend -->
 <div class="flex flex-wrap items-center gap-4 text-xs font-label-mono-detail text-on-surface-variant">
@@ -785,34 +784,6 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
 </div>
 </div>
 </section>
-<!-- TRAILER MODAL DIALOG (visionOS Liquid Glass Modal) -->
-<div class="hidden fixed inset-0 z-[100] flex items-center justify-center p-gutter sm:p-margin bg-surface-container-lowest/80 backdrop-blur-3xl transition-opacity" id="trailer-modal">
-<div class="relative w-full max-w-4xl rounded-3xl bg-surface-container/90 backdrop-blur-2xl p-space-md sm:p-space-lg shadow-[0_32px_64px_rgba(0,0,0,0.9)]">
-<!-- Modal Close Button -->
-<button class="absolute top-4 right-4 w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-high text-on-surface hover:text-primary transition-all" onclick="document.getElementById('trailer-modal').classList.add('hidden')" type="button">
-<span class="material-symbols-outlined text-xl">close</span>
-</button>
-<div class="space-y-space-md">
-<div class="space-y-1">
-<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Official Preview Trailer</span>
-<h4 class="font-headline-md text-headline-md text-primary">Crimson Harbor (2025)</h4>
-</div>
-<!-- Video Player Visualizer Aspect 16:9 -->
-<div class="relative aspect-video rounded-2xl overflow-hidden bg-surface-container-lowest flex items-center justify-center shadow-inner">
-<div class="absolute inset-0 bg-cover bg-center opacity-70" data-alt="Dramatic 16 by 9 frame from Crimson Harbor movie showing an illuminated nighttime pier over dark misty ocean waters with silhouette figures and moody cinematography." style="background-image: url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%209%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230b0c10%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231d1a14%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2216%22%20height%3D%229%22%20fill%3D%22url%28%23g%29%22/%3E%3C/svg%3E');">
-</div>
-<button class="relative z-10 w-20 h-20 rounded-full bg-secondary text-on-secondary flex items-center justify-center hover:scale-110 transition-transform shadow-[0_0_32px_rgba(209,197,173,0.8)]" type="button">
-<span class="material-symbols-outlined text-4xl">play_arrow</span>
-</button>
-<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-label-mono-detail text-primary bg-surface-container-lowest/60 backdrop-blur-md px-4 py-2 rounded-xl">
-<span>Christie 4K DCI • Dolby Atmos 7.1 Stem</span>
-<span>00:00 / 02:45</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
 <script>
   // Simple micro-interactions for date selector and filters
   document.querySelectorAll('.date-pill').forEach(pill => {
@@ -844,12 +815,12 @@ body.aur-seat main.pt-20{padding-top:7.4rem!important}
    OPTIONAL real video: set a file/URL per movie below (e.g. crimson:'trailers/crimson-harbor.mp4'); the hero and the full-screen player will use it. */
 var AUR_VIDEOS={crimson:'',mars:'',lantern:''};   /* your own mp4 files / URLs */
 var AUR_MIRROR=false;                             /* set true to flip left/right of the 3D hall */
-var AUR_YT={crimson:'',mars:'',lantern:''};       /* YouTube video IDs, e.g. 'dQw4w9WgXcQ' (hero + full-screen player) */
-var AUR_POSTERS={crimson:'',mars:'',lantern:''};  /* poster image URLs (or files next to the HTML) */
+var AUR_YT={crimson:'BfCIPsEGAS8',mars:'COv52Qyctws',lantern:'GY4BgdUSpbE'};       /* YouTube video IDs, e.g. 'dQw4w9WgXcQ' (hero + full-screen player) */
+var AUR_POSTERS={crimson:'https://m.media-amazon.com/images/M/MV5BMTM3ZGUwYTEtZTI5NS00ZmMyLTk2YmQtMWU4YjlhZTI3NjRjXkEyXkFqcGc%40._V1_.jpg',mars:'https://m.media-amazon.com/images/M/MV5BZDMzN2I4ZDctNTgzOS00NjA2LTk5NTUtMDU0OWJlZDc4ZGYwXkEyXkFqcGc%40._V1_.jpg',lantern:'https://m.media-amazon.com/images/M/MV5BNGE4ODdhODgtNzI1My00MDFlLWI2ZTItYjRiODdmMTk2OGFlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg'};  /* poster image URLs (or files next to the HTML) */
 var AUR_MV=[
-{k:'crimson',t:'CRIMSON HARBOR',tag:['EVERY HARBOR','HIDES A SECRET','ONE NIGHT','NO WAY BACK'],cert:'CERT 15',tl:'A dangerous coast. A deeper secret.',dur:'2h 38m',gen:'Neo-Noir Mystery Thriller',lang:'English & French Subtitles',t1:'Christie 4K Laser',t2:'Dolby Atmos 128-Ch',r:'9.4',aud:1,dir:'Elara Vance',cast:'Anya Lynch · Liam Rowe',syn:"When an enigmatic heiress slips into the mist-shrouded waters of Saint-Guénole, Scotland Yard's most reclusive detective unearths an elite continental syndicate shrouded beneath high-society silence."},
-{k:'mars',t:'ECHOES OF MARS',tag:['THE SIGNAL','CAME FROM BELOW','THEY ARE LISTENING','RUN'],cert:'CERT 12A',tl:'The signal was never meant to be answered.',dur:'2h 45m',gen:'Sci-Fi Epic',lang:'English',t1:'IMAX Laser 4K',t2:'Dolby Atmos 128-Ch',r:'9.1',aud:2,dir:'Marcus Thorne',cast:'Tariq Mehra · Sana Rao',syn:'A bio-acoustic surveyor hears a transmission beneath the Martian ice, and learns that something below has been waiting to be heard.'},
-{k:'lantern',t:'THE LAST LANTERN',tag:['ONE LIGHT','LEFT BURNING','A VILLAGE WAITS','BELIEVE'],cert:'CERT U',tl:'One light. Left burning.',dur:'2h 32m',gen:'Period Drama',lang:'Tamil',t1:'Barco 2K Laser',t2:'Dolby 7.1',r:'8.9',aud:1,dir:'Arjun Pillai',cast:'Meera Das · Kabir Nair',syn:'One lantern is left burning in a coastal village that waits for a ship that may never return.'}];
+{k:'crimson',t:'KALKI 2898 AD',tag:['EVERYTHING','IS ABOUT TO CHANGE','A NEW WORLD','AWAITS'],cert:'U/A',tl:'Everything is about to change.',dur:'2h 55m',gen:'Sci-Fi Action Epic',lang:'Telugu · Hindi · Tamil · Malayalam · Kannada',t1:'Christie 4K Laser',t2:'Dolby Atmos',r:'FEATURED',aud:1,dir:'Nag Ashwin',cast:'Prabhas · Amitabh Bachchan · Kamal Haasan · Deepika Padukone',syn:'Centuries into the future, a prophecy signals the rebirth of an avatar. A warrior must protect the one who could change the fate of a dystopian world.'},
+{k:'mars',t:'JAWAN',tag:['A MAN','A MISSION','A NATION','WILL RISE'],cert:'U/A',tl:'A high-octane action thriller.',dur:'2h 49m',gen:'Action Thriller',lang:'Hindi · Tamil · Telugu',t1:'IMAX Laser 4K',t2:'Dolby Atmos',r:'FEATURED',aud:2,dir:'Atlee',cast:'Shah Rukh Khan · Nayanthara · Vijay Sethupathi · Deepika Padukone',syn:'An emotional action thriller about a man determined to rectify the wrongs in society, starring Shah Rukh Khan and directed by Atlee.'},
+{k:'lantern',t:'RRR',tag:['RISE','ROAR','REVOLT','TOGETHER'],cert:'U/A',tl:'Rise. Roar. Revolt.',dur:'3h 02m',gen:'Epic Period Action Drama',lang:'Telugu · Hindi · Tamil · Kannada · Malayalam',t1:'Barco 4K Laser',t2:'Dolby Atmos',r:'FEATURED',aud:1,dir:'S. S. Rajamouli',cast:'N. T. Rama Rao Jr. · Ram Charan · Ajay Devgn · Alia Bhatt',syn:'Two legendary revolutionaries return home after a journey far away, joining forces to fight back against British colonial rule in 1920s India.'}];
 var AUR_AD=6,AUR_TR=53,AUR_T0=AUR_MV.map(function(m){return m.t});
 function aurGlow(g,x,y,r,c){var q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,c);q.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=q;g.fillRect(x-r,y-r,r*2,r*2)}
 function aurTx(g,s,x,y,z,c,w,sp,al){g.save();g.globalAlpha=al==null?1:al;g.fillStyle=c||'#fff';g.font=(w||500)+' '+z+'px "Plus Jakarta Sans",Inter,system-ui,sans-serif';g.textAlign='center';try{g.letterSpacing=(sp||0)+'px'}catch(e){}g.fillText(s,x,y);g.restore()}
@@ -891,10 +862,8 @@ function aurAd(g,W,H,i,w){g.save();g.scale(W/1024,H/428);var X=1024,Y=428;functi
 /* 3D screen: 6 s ad, then the full trailer, looping */
 function aurFrame(g,t,m){var u=t%(AUR_AD+AUR_TR);g.fillStyle='#000';g.fillRect(0,0,1024,428);if(u<AUR_AD)aurAd(g,1024,428,Math.floor(u/2)%3,u%2);else aurCine(g,1024,428,u-AUR_AD,m,'full')}
 
-function aurYtId(v){v=(v||'').trim();var m=/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([A-Za-z0-9_-]{11})/.exec(v);return m?m[1]:(/^[A-Za-z0-9_-]{11}$/.test(v)?v:'')}
-function aurLoadMedia(){try{var M=JSON.parse(localStorage.getItem('aur-media')||'{}');AUR_MV.forEach(function(m){var o=M[m.k];if(!o)return;if(o.t)m.t=o.t.toUpperCase();AUR_YT[m.k]=o.yt||AUR_YT[m.k];if(o.yt&&!AUR_POSTERS[m.k])AUR_POSTERS[m.k]='https://i.ytimg.com/vi/'+o.yt+'/hqdefault.jpg'})}catch(e){}}
 function aurPosters(){[].forEach.call(document.querySelectorAll('img[data-mv]'),function(i){var u=AUR_POSTERS[i.getAttribute('data-mv')];if(u){i.src=u;i.style.objectFit='cover'}})}
-aurLoadMedia();aurPosters();
+aurPosters();
 </script><script>/* Home: full-bleed cinematic teaser backdrop (changes per movie) + full-screen trailer player */
 (function(){
 var sec=document.querySelector('section');if(!sec)return;
@@ -908,7 +877,7 @@ function size(){cover();var w=Math.min(1600,Math.max(640,bd.clientWidth)),h=Math
 AUR_MV.forEach(function(m){if(AUR_VIDEOS[m.k]){var v=document.createElement('video');v.src=AUR_VIDEOS[m.k];v.muted=true;v.loop=true;v.playsInline=true;v.preload='auto';v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s';bd.appendChild(v);vids[m.k]=v}});
 var cur=-1,T0=performance.now();
 function cap(s){return s.toLowerCase().replace(/\b\w/g,function(c){return c.toUpperCase()}).replace(' Of ',' of ')}
-function put(i){var m=AUR_MV[i];H.pill&&(H.pill.textContent=' NOW SHOWING • THEATER AUDITORIUM '+m.aud+' ');H.rate&&(H.rate.textContent=m.r+' CRITICAL ACCLAIM');H.title&&(H.title.textContent=cap(m.t));H.tl&&(H.tl.textContent=m.tl);H.cert&&(H.cert.textContent=m.cert);H.dur&&(H.dur.textContent=m.dur);H.gen&&(H.gen.textContent=m.gen);H.lang&&(H.lang.textContent=m.lang);H.t1&&(H.t1.textContent=m.t1);H.t2&&(H.t2.textContent=m.t2);H.syn&&(H.syn.textContent=m.syn)}
+function put(i){var m=AUR_MV[i];H.pill&&(H.pill.textContent=' NOW SHOWING • THEATER AUDITORIUM '+m.aud+' ');H.rate&&(H.rate.textContent=m.r+' CINEMA SELECTION');H.title&&(H.title.textContent=cap(m.t));H.tl&&(H.tl.textContent=m.tl);H.cert&&(H.cert.textContent=m.cert);H.dur&&(H.dur.textContent=m.dur);H.gen&&(H.gen.textContent=m.gen);H.lang&&(H.lang.textContent=m.lang);H.t1&&(H.t1.textContent=m.t1);H.t2&&(H.t2.textContent=m.t2);H.syn&&(H.syn.textContent=m.syn)}
 function ytShow(k){Object.keys(yts).forEach(function(o){if(o!==k){var f=yts[o];f.style.opacity=0;setTimeout(function(){if(f.parentNode&&yts[o]===f&&o!==AUR_MV[cur].k){f.remove();delete yts[o]}},1000)}});var id=AUR_YT[k];if(id&&!yts[k]){var f=document.createElement('iframe');f.setAttribute('allow','autoplay; encrypted-media; picture-in-picture');f.setAttribute('tabindex','-1');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=1&controls=0&loop=1&playlist='+id+'&playsinline=1&modestbranding=1&rel=0&disablekb=1';f.style.cssText='position:absolute;left:50%;top:50%;border:0;pointer-events:none;opacity:0;transition:opacity .9s;transform:translate(-50%,-50%)';bd.appendChild(f);yts[k]=f;cover();setTimeout(function(){f.style.opacity=1},1200)}else if(yts[k])yts[k].style.opacity=1}
 function set(i){var first=cur<0;cur=i;window.aurHeroMovie=i;ytShow(AUR_MV[i].k);if(first){put(i)}else{[].forEach.call(document.querySelectorAll('[data-h]'),function(e){e.style.opacity=0});setTimeout(function(){put(i);[].forEach.call(document.querySelectorAll('[data-h]'),function(e){e.style.opacity=1})},420)}
  Object.keys(vids).forEach(function(k){var on=k==AUR_MV[i].k;vids[k].style.opacity=on?1:0;if(on)vids[k].play().catch(function(){})})}
@@ -937,16 +906,6 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
 /* ---------- offers shown in the middle of each trailer ---------- */
 var OFF=[['4DX NIGHTS','Book Screen 3 tonight and get 15% off','Use code AURORA15'],['WEEKEND COMBO','Popcorn + cola for ₹199 with any ticket','Add at checkout'],['BANK OFFER','10% cashback with Skyline Bank cards','Valid on all screens']],oe=document.createElement('div');oe.className='aur-offer';oe.innerHTML='<small></small><b></b><span></span>';bd.parentElement.appendChild(oe);var oc=-1;
 function offer(l,c){var on=l>5&&l<10.5;if(c!==oc){oc=c;var o=OFF[c%OFF.length];oe.children[0].textContent='OFFER · '+o[0];oe.children[1].textContent=o[1];oe.children[2].textContent=o[2]}oe.classList.toggle('on',on)}
-/* ---------- trailer links panel (paste YouTube links; poster is taken from the trailer thumbnail) ---------- */
-function retitle(){AUR_MV.forEach(function(m,i){var o=AUR_T0[i];if(m.t===o)return;var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n,L=[];while(n=w.nextNode())L.push(n);L.forEach(function(n){if(n.parentNode&&/SCRIPT|STYLE|INPUT|TEXTAREA/.test(n.parentNode.nodeName))return;var re=new RegExp(o.replace(/ /g,'\\s+'),'ig');if(re.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(re,function(x){return x===x.toUpperCase()?m.t:cap(m.t)})});AUR_T0[i]=m.t})}
-var mb=document.createElement('button');mb.className='aur-mbtn';mb.innerHTML='▶ ADD TRAILER LINKS';bd.parentElement.appendChild(mb);
-mb.onclick=function(){var M={};try{M=JSON.parse(localStorage.getItem('aur-media')||'{}')}catch(e){}var d=document.createElement('div');d.className='modal-aur';d.innerHTML='<div class="aur-panel"><h3>Trailer links</h3><p>Paste a YouTube link for each movie (optionally rename it). The poster is taken from the trailer thumbnail and the hero plays the trailer. Leave blank to use the built-in teaser.</p>'+AUR_MV.map(function(m){var o=M[m.k]||{};return'<label>'+cap(AUR_T0[AUR_MV.indexOf(m)])+'</label><input data-k="'+m.k+'" data-f="t" placeholder="Movie title (optional)" value="'+(o.t||'')+'"><input data-k="'+m.k+'" data-f="yt" placeholder="https://www.youtube.com/watch?v=…" value="'+(o.yt?'https://youtu.be/'+o.yt:'')+'">'}).join('')+'<div class="aur-row"><button class="btng" id="aur-x">Cancel</button><button class="btnc" id="aur-s">Save</button></div><div class="aur-note" id="aur-n"></div></div>';document.documentElement.appendChild(d);
- d.querySelector('#aur-x').onclick=function(){d.remove()};d.querySelector('#aur-s').onclick=function(){var R={},bad=0;[].forEach.call(d.querySelectorAll('input'),function(i){var k=i.dataset.k;R[k]=R[k]||{};if(i.dataset.f=='t')R[k].t=i.value.trim();else{var id=aurYtId(i.value);if(i.value.trim()&&!id)bad=1;R[k].yt=id}});
-  if(bad){d.querySelector('#aur-n').textContent='One of the links is not a valid YouTube link.';return}
-  try{localStorage.setItem('aur-media',JSON.stringify(R))}catch(e){}
-  AUR_MV.forEach(function(m){var o=R[m.k]||{};if(o.t)m.t=o.t.toUpperCase();AUR_YT[m.k]=o.yt||'';AUR_POSTERS[m.k]=o.yt?'https://i.ytimg.com/vi/'+o.yt+'/hqdefault.jpg':''; if(yts[m.k]){yts[m.k].remove();delete yts[m.k]}});
-  aurPosters();retitle();if(cur>=0){put(cur);ytShow(AUR_MV[cur].k)}d.remove()}};
-aurLoadMedia();retitle();
 window.aurOpenTrailer=openP;requestAnimationFrame(loop)})();
 </script><script id="aurora-nav">
 /* Navigation wiring only. No visual or data changes. */
