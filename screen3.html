@@ -582,12 +582,24 @@ function build(S,L,sel,m,au,DD){
  /* curved screen */
  var cs=document.createElement('canvas');cs.width=1024;cs.height=428;var g=cs.getContext('2d'),tex=new THREE.CanvasTexture(cs);
  var vtex=null;if(AUR_VIDEOS[m.k]){var vv=document.createElement('video');vv.src=AUR_VIDEOS[m.k];vv.muted=true;vv.loop=true;vv.playsInline=true;vv.crossOrigin='anonymous';vv.play().catch(function(){});vtex=new THREE.VideoTexture(vv)}
- var R=sw*1.1,tl=sw/R,SEG=96,BW=.1;
- function arc(t0,t1,y0,y1,off,mt){var ps=[],us=[],ix=[],R2=R+off,i;for(i=0;i<=SEG;i++){var t=t0+(t1-t0)*i/SEG,x=R2*Math.sin(t),z=R-R2*Math.cos(t);ps.push(x,ys+y0,z,x,ys+y1,z);us.push(i/SEG,0,i/SEG,1)}for(i=0;i<SEG;i++){var q=i*2;ix.push(q,q+2,q+1,q+1,q+2,q+3)}
-  var g_=new THREE.BufferGeometry();g_.setAttribute('position',new THREE.Float32BufferAttribute(ps,3));g_.setAttribute('uv',new THREE.Float32BufferAttribute(us,2));g_.setIndex(ix);var o=new THREE.Mesh(g_,mt);scene.add(o);return o}
- arc(-tl/2,tl/2,-sh/2,sh/2,0,new THREE.MeshBasicMaterial({map:vtex||tex,side:THREE.DoubleSide,toneMapped:false}));
- var bm=new THREE.MeshBasicMaterial({color:0x050506,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:2,polygonOffsetUnits:2}),dB=BW/R;
- arc(-tl/2-dB,tl/2+dB,sh/2,sh/2+BW,.004,bm);arc(-tl/2-dB,tl/2+dB,-sh/2-BW,-sh/2,.004,bm);arc(-tl/2-dB,-tl/2,-sh/2-BW,sh/2+BW,.004,bm);arc(tl/2,tl/2+dB,-sh/2-BW,sh/2+BW,.004,bm);
+ /* Seam-free continuous curved cinema screen and one-piece bezel.
+   Use a single open cylinder segment for each surface so no centre join is visible. */
+ var R=sw*1.1,tl=sw/R,SEG=192,BW=.1;
+ var screenMaterial=new THREE.MeshBasicMaterial({map:vtex||tex,side:THREE.DoubleSide,toneMapped:false});
+ var screenGeometry=new THREE.CylinderGeometry(R,R,sh,SEG,1,true,Math.PI-tl/2,tl);
+ screenGeometry.computeVertexNormals();
+ var screenMesh=new THREE.Mesh(screenGeometry,screenMaterial);
+ screenMesh.scale.x=-1;
+ screenMesh.position.set(0,ys,R+.02);
+ scene.add(screenMesh);
+ var bezelMaterial=new THREE.MeshBasicMaterial({color:0x050506,side:THREE.DoubleSide,toneMapped:false});
+ var dB=BW/R;
+ var bezelGeometry=new THREE.CylinderGeometry(R+BW,R+BW,sh+2*BW,SEG,1,true,Math.PI-tl/2-dB,tl+2*dB);
+ bezelGeometry.computeVertexNormals();
+ var bezelMesh=new THREE.Mesh(bezelGeometry,bezelMaterial);
+ bezelMesh.scale.x=-1;
+ bezelMesh.position.set(0,ys,R);
+ scene.add(bezelMesh);
  var sl=new THREE.PointLight(0xffffff,.5,60);sl.position.set(0,ys,5);scene.add(sl);var px=document.createElement('canvas');px.width=px.height=1;var pg=px.getContext('2d');
  /* RGB accent: only near the screen, toggleable */
  /* camera + walking */
@@ -636,7 +648,7 @@ function build(S,L,sel,m,au,DD){
   amb.intensity=.07+.2*Lv;hem.intensity=.06+.17*Lv;pls.forEach(function(q){q.intensity=.14+.3*Lv});cove.color.setRGB(.25+.5*Lv,.2+.4*Lv,.12+.24*Lv);lampM.color.setRGB(.2+.8*Lv,.16+.64*Lv,.1+.4*Lv);
   if(!vtex){aurFrame(g,T.tm,m);tex.needsUpdate=true}var ct=now/1000;rU.t.value=ct;rg.visible=T.rgb;wl.forEach(function(w_){w_.visible=!T.rgb});
   if(++fr%8==0){pg.drawImage(cs,0,0,1,1);var q=pg.getImageData(0,0,1,1).data;sl.color.setRGB(q[0]/255,q[1]/255,q[2]/255);sl.intensity=.5+1.7*(1-Lv)}
-  if(is4&&T.mode=='seated'&&T.play){var tt=T.tm;sway(tt);cam.rotation.x+=Math.sin(tt*2.1)*.012;cam.rotation.z+=Math.cos(tt*1.7)*.01;cam.position.y+=Math.sin(tt*5.3)*.004}
+  /* Screen 3: keep the seated camera and 4DX seats stable; disable continuous bobbing/sway. */
   rd.render(scene,cam)})(last)}
 window.aurHallDebug={collect:collect,layout:layout,doors:doorsDom,state:function(){return T&&{mode:T.mode,dist:+T.dist.toFixed(2),len:T.path?+T.path.len.toFixed(1):0,id:T.id,door:T.door?T.door.wall+':'+T.door.x.toFixed(1)+','+T.door.z.toFixed(1):null}},seek:function(v){if(T){if(T.mode=='intro'){T.it=2.45}else T.dist=v}},it:function(v){if(T)T.it=v}};
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button');if(b&&/view seat in 3d/i.test(b.textContent.replace(/\s+/g,' '))){e.preventDefault();e.stopPropagation();window.aurOpen3D({currentTarget:b})}},true);
